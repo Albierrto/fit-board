@@ -340,3 +340,52 @@ New store this run: Gap mainline (Black Friday prices). The Gap search API works
 - Mondo di Marco zigzag mohair cardigan, Italy, XL 54, eBay, $46.36: https://www.ebay.com/itm/800961927855
 - Old Navy long sleeve wool-blend polo sweater, Peppercorn brown, $29.99.
 - BR Factory argyle sweater, green, $33.
+
+## 2026-12-01 (scheduled hunt, evening)
+
+**Re-check:** all 105 buyable pieces in looks were checked on Dec 1 (ASOS stockprice API matched to each product's own variant sizes, Uniqlo stock API, Old Navy/Gap/BR Factory size pickers, H&M size buttons, eBay listing pages, Poshmark offer status). Vinted item pages now sit behind a "verify you are human" check, so Vinted pieces were confirmed by finding them in live catalog searches. Everything still in stock or live got `checked:'Dec 1'`. Black Friday ended, so most ASOS and H&M prices went back up (ASOS barn jacket $59.95, J&J henley $39.95, H&M overshirts $39.99 to $59.99). Old Navy is still on its Cyber deal (chelsea boots $29.99, cable crew $23.99, rugby $21.99). Uniqlo dropped the padded shirt jacket to $49.90 and the JW Anderson flannels and mustard V-neck to $29.90. Sears argyle cardigan now $31.44, vintage rayon shirt $51.97, Nice as Heck cardigan $60.49.
+
+**Removed (16 pieces, 21 looks):**
+
+- ASOS cobalt fisherman rib sweater, J&J beige longline overcoat, J&J brown flannel, SEQWL black chunky loafers, ASOS pinstripe barrel pants: out of stock in his size.
+- Uniqlo x JW Anderson Fair Isle sweater: XL sold out.
+- Gap stone cords (36 waist) and Gap navy polo cardigan: sold out in his size.
+- BR Factory lofty shawl cardigan and Fair Isle reverse sweater: XL sold out.
+- H&M fuzzy brown hooded zip cardigan: XL out of stock.
+- Uniqlo x EG olive fleece jacket (eBay 358705185208): sold Nov 28.
+- Vintage Zeppelin cardigan (eBay 298362441685): ended by seller Nov 28.
+- Vintage J. Bernard mohair cardigan (eBay 366777109011): ended by seller Dec 1.
+- German grandpa cardigan (Vinted 9937128288) and Hermans ski sweater (Vinted 10727265685): no longer in any Vinted catalog search, treated as sold.
+
+**Swapped instead of removed:**
+
+- The 7 looks that used the BR Factory shawl cardigan now use a secondhand Banana Republic chocolate cable shawl cardigan, XL, eBay, $51.19 with free shipping: https://www.ebay.com/itm/307311300623
+- The 13 looks that used the SEQWL black loafers now use Old Navy black faux leather penny loafers, $24.99 (sizes 8 to 12): https://oldnavy.gap.com/browse/product.do?pid=801627002
+
+**Added: 6 new pieces plus the 2 swaps, 9 looks.** All in stock in XL on Dec 1. Secondhand prices are landed.
+
+- Uniqlo x F.Risso 3D knit mock neck sweater, tan with black stripes, $29.90: https://www.uniqlo.com/us/en/products/E491363-000/00?colorDisplayCode=34
+- Uniqlo x F.Risso 3D knit turtleneck, sky blue with tan stripes, $39.90: https://www.uniqlo.com/us/en/products/E491365-000/00?colorDisplayCode=64
+- Lands' End cotton wool button mock neck sweater, dark oatmeal donegal, $53.97 with code PINECONES: https://www.landsend.com/products/mens-long-sleeve-cotton-wool-button-up-mock-sweater/id_406322
+- Grayers wool blend cable shawl cardigan, rust, XL, eBay, $61.09: https://www.ebay.com/itm/840162929026
+- Pendleton wool board shirt, solid teal, loop collar, XL, 26.5 in. pit to pit, Poshmark, $71.49: https://poshmark.com/listing/Pendleton-Wool-Board-Shirt-Solid-Teal-Loop-Collar-Virgin-Wool-Mens-XL-6ae5387aaa5c239ed9e03a5b
+- Uniqlo x Engineered Garments fleece pullover, camel, XL, eBay, $43.29 (returns accepted): https://www.ebay.com/itm/257839108286
+
+New stores this run: Lands' End (55% off sitewide with a code; select a size on the product page and it shows "In Stock"), plus the Uniqlo x F.Risso collab. Drawing: crew tops now take `neck:'turtle'`, `'mock'` or `'mockbtn'`.
+
+**Passed on:**
+
+- Lands' End fuzzy crewneck: polyester, looks cheap.
+- Marni x Uniqlo brown knit vest (eBay 287587266897): women's XL.
+- Uniqlo x EG brown fleece (eBay 407260490498): same piece as the one added but $15 more.
+- Pendleton green and yellow 60s plaid shirt (Poshmark): moth holes.
+- Taylor Stitch sale: XL is a 44 chest and the good pieces are $90 to $100.
+- Uniqlo souffle polo in dark brown and lambswool V-neck cardigan: XL sold out.
+
+**Watching:**
+
+- Vintage Rey Wear Cowichan-style hand knit roll neck, cream with navy, XL, eBay, $62.94: https://www.ebay.com/itm/267792707689 (great piece, but no measurements or tag photo).
+- Vintage St. John's Bay western Cowichan pullover, XL, eBay, $63.33: https://www.ebay.com/itm/257351806473
+- Uniqlo x F.Risso 3D knit mock neck in black with blue stripe, $29.90.
+- Pendleton teal board shirt, second listing, XL, 25 in. pit to pit, Poshmark, $71.49.
+- Vintage 1950s Woolrich red wool hunting coat, XL, eBay, $41.54 (distressed): https://www.ebay.com/itm/186923415585

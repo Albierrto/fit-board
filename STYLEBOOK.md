@@ -142,3 +142,15 @@ Sources read: MR PORTER "How To Get Your Layers Right" (Sep 2026), Valet. "Rugge
 - **Soft cord sport coat over a tee** is the cheapest way into tailoring. Made the board: $30 vintage J.Crew cord coat.
 - **Our Legacy FW26** leans on dark, muted colors and reworked 1940s military coats. Not on the board yet. A secondhand deck jacket or mechanic jacket would fit.
 - **Tip:** Vinted item pages load now from a vinted.com tab (fetch `/items/ID`, then read `is_closed` and `can_buy`). The Gap search API's inventory count can say "In Stock" when every size is sold out, so always open the product page.
+
+### 2026-12-01
+
+Sources read: Style Uncut's summary of Die, Workwear!'s autumn/winter picks, MR PORTER "The Big Style Lessons We Learnt This Year", Wallpaper* on A/W 2026 menswear, a Modex piece on the FW26 high neck trend. Permanent Style's knitwear page failed to load again. Next run, try Put This On directly, Popeye and an Our Legacy or Story mfg. lookbook.
+
+- **High necks under coats** (Modex, Wallpaper*: roll necks at Lemaire, Agnona, Piacenza). A turtleneck or mock neck does the job of a shirt under a coat or work jacket. Made the board: F.Risso turtleneck under the black overcoat and the tan work jacket, F.Risso mock neck under the overcoat, Lands' End donegal mock under the work jacket.
+- **Break dark outfits with a light neutral** (Modex). Made the board: mock neck and overcoat with cream wool pants.
+- **Warm color over black looks rich** (MR PORTER's tonal brown note, applied to rust). Made the board: rust shawl cardigan over all black.
+- **Cardigan in place of a blazer over a tee** (MR PORTER). Made the board: rust shawl over the black boxy tee.
+- **"Cold cowboy": 70s ski meets Western, Cowichan knits, denim shirts** (Die, Workwear!). Not on the board yet. A Rey Wear roll neck is in Watching; it needs measurements.
+- **Padded "heat bubble" jackets** (Die, Workwear!). Not on the board yet. Uniqlo's MA-1 was sold out in XL.
+- **Tip:** Vinted item pages are behind a human check again. Searching the catalog for the item's keywords and looking for its id works as a live check. ASOS product pages carry other products' variants, so read stock from `/api/product/catalogue/v4/stockprice` and match sizes to the variant ids.
