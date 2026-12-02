@@ -43,7 +43,7 @@ Updated Nov 19 from photos he sent. The keys match the `mine:true` entries in in
   - Taupe nylon jacket (FF.LA), regular length.
   - Black overcoat.
   - Light stone zip jacket.
-- **Shoes:** white sneakers and brown Uggs.
+- **Shoes:** white sneakers, brown Uggs, and dark brown faux leather Chelsea boots (Chaps, bought Dec 2).
 
 ## Principles the board uses
 

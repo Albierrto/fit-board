@@ -389,3 +389,7 @@ New stores this run: Lands' End (55% off sitewide with a code; select a size on 
 - Uniqlo x F.Risso 3D knit mock neck in black with blue stripe, $29.90.
 - Pendleton teal board shirt, second listing, XL, 25 in. pit to pit, Poshmark, $71.49.
 - Vintage 1950s Woolrich red wool hunting coat, XL, eBay, $41.54 (distressed): https://www.ebay.com/itm/186923415585
+
+## 2026-12-02 (his purchase)
+
+**His closet:** added the Chaps Tribeca Chelsea boots he bought at Walmart (DK Brown Burnished, faux leather) as `myChelsea`. The two looks that used the Old Navy cognac Chelsea boots now use his pair, and the Old Navy boots came off the catalog. "Denim Jacket + Chelseas" moved to the closet looks, with 3 new closet looks: work jacket with navy waffle and cream pants, overcoat with brown sweater and navy wool pants, honey long sleeve with slate chinos.
