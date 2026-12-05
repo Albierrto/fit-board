@@ -1004,6 +1004,7 @@ NEW_LOOKS.forEach((l,i)=>l.seq=i);
 const LOOKS=[...CLOSET_LOOKS,...NEW_LOOKS].map(l=>Object.assign(l,{isNew:true})).concat(LOOKS_BASE);
 LOOKS.forEach((l,i)=>{l.no=i+1;l.pieces=[l.layer,l.top,l.bottom,l.shoes].filter(Boolean);l.total=l.pieces.reduce((s,k)=>s+PR[k].price,0);l.jeans=PR[l.bottom].jeans;});
 const HUNT=[
+  {name:'Brown lace-up boots in 11.5',what:'Moc-toe work boots, suede chukkas and desert boots, and classic suede hikers in size 11.5. Look for clean soles and no cracks in the leather',range:'$40 to $90',url:'https://www.ebay.com/sch/i.html?_nkw=mens+moc+toe+boots+OR+chukka+boots+brown+11.5&LH_BIN=1&_sop=15'},
   {name:'Hand knit Cowichan and southwestern sweaters in XL',what:'Chunky hand knits (Woolrich, Rey Wear, Cowichan) for the cold cowboy look. Ask for or check a pit to pit photo, about 24 to 27 in.',range:'$35 to $70',url:'https://www.ebay.com/sch/i.html?_nkw=vintage+hand+knit+cowichan+sweater+mens+XL&LH_BIN=1&_sop=15'},
   {name:'Poshmark wool peacoats and car coats in XL',what:'Navy wool peacoats to wear over a sweater and light pants. Skip anything marked Fair or with moth holes',range:'$25 to $60',url:'https://poshmark.com/search?query=wool%20peacoat&department=Men&size%5B%5D=XL&sort_by=price_asc&availability=available'},
   {name:'Grailed padded and puffer blousons in XL',what:'Short puffy jackets from EG, Uniqlo U and Japanese brands. Set size to XL in the filters',range:'$50 to $120',url:'https://www.grailed.com/shop?query=padded%20blouson&sort=price_low_high'},

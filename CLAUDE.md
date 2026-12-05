@@ -40,6 +40,7 @@ The whole site is one file, `index.html`. Edit it directly. There is no build st
 - **Stock first.** Never put a piece on the board unless it is in stock in his size, checked that day:
   - Tops and jackets: XL.
   - Pants: XL, or a 36 waist for tailored pants.
+  - Shoes: US men's 11.5 (Dec 5). The one shoe gap is a rugged brown lace-up boot: moc-toe work boot, suede chukka or desert boot, or a classic suede hiking boot. Skip tactical or sneaker-sole boots. His dark brown Chelsea boots already cover the dressier slot.
   - Secondhand listings must be live, Buy It Now (not an auction), and tagged XL. For vintage, check measurements: about 24 to 27 inches pit to pit.
 - **Re-check every run.** Re-check every purchasable piece that appears in a look:
   - Sold out or listing ended: remove the piece and every look that uses it, or swap in a verified replacement.
