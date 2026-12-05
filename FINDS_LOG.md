@@ -393,3 +393,44 @@ New stores this run: Lands' End (55% off sitewide with a code; select a size on 
 ## 2026-12-02 (his purchase)
 
 **His closet:** added the Chaps Tribeca Chelsea boots he bought at Walmart (DK Brown Burnished, faux leather) as `myChelsea`. The two looks that used the Old Navy cognac Chelsea boots now use his pair, and the Old Navy boots came off the catalog. "Denim Jacket + Chelseas" moved to the closet looks, with 3 new closet looks: work jacket with navy waffle and cream pants, overcoat with brown sweater and navy wool pants, honey long sleeve with slate chinos.
+
+## 2026-12-04 (scheduled hunt, evening)
+
+**Re-check:** all 94 buyable pieces in looks were checked on Dec 4 (Uniqlo stock API, ASOS stockprice API matched to each product's own variant sizes, Old Navy/Gap/BR Factory size pickers, H&M size buttons, Lands' End size picker, eBay listing pages, Poshmark inventory status, Vinted catalog search). Everything still in stock or live got `checked:'Dec 4'`. Price changes: Old Navy's Cyber deals mostly ended (90s cords $38.49, walnut vest $49.99, rugby $54.99, red cable $59.99, cream workwear pants $31.49, cream long sleeve $20.99; the "deal" tag came off the vest, rugby and red cable looks). Uniqlo purple and olive fleece now $39.90. Gap olive stripe crew $40 after 50% off. Lands' End mock neck $59.97 with code SNOWDAY. Sears argyle cardigan $27.74, Pendleton teal board shirt $64.49.
+
+**Removed (5 pieces, 6 looks):**
+
+- Uniqlo orange fleece pullover: XL sold out.
+- Jack & Jones double zip jacket and cord zip overshirt (ASOS): XL out of stock.
+- BR Factory diamond quilted jacket: XL sold out.
+- Old Navy gray baggy chinos: 36 waist sold out. "Cream on Gray" now uses his own gray work pants; "Brown Tee, Gray Chinos" would have been all closet, so it was dropped.
+
+**Added: 5 pieces, 10 looks.** All in stock in XL on Dec 4. Secondhand prices are landed.
+
+- Uniqlo lambswool crew, deep plum (color 78), $39.90: https://www.uniqlo.com/us/en/products/E486071-000/00?colorDisplayCode=78
+- J.Crew Factory merino wool blend turtleneck, black, $36: https://factory.jcrew.com/p/mens/categories/clothing/sweaters/merino/merino-wool-blend-turtleneck-sweater/CZ993
+- J.Crew Factory Fair Isle sweater polo, navy, lambswool blend, $63: https://factory.jcrew.com/p/mens/categories/clothing/polos/sweater-polos/fair-isle-sweater-polo-in-supersoft-lambswool-blend/CY337
+- Engineered Garments x Uniqlo PUFFTECH short blouson, charcoal navy, XL, excellent, eBay, $72.28: https://www.ebay.com/itm/206641954701
+- Vintage Woolrich hand knit wool sweater, charcoal with red crosses and a tan arrow band, XL, about 24.5 in. pit to pit (tape photo), eBay, $48.77: https://www.ebay.com/itm/860163281619
+- HUNT: eBay hand knit Cowichans, Poshmark peacoats in XL, Grailed padded blousons.
+
+New store this run: J.Crew Factory. Its product pages carry a `skus` map in the page HTML with `"size":"X-LARGE","orderable":true|false` per color, which is the easiest stock read.
+
+**Passed on:**
+
+- Gap navy quilted peacoat (eBay 117556274133): condition listed as Fair.
+- Tommy Hilfiger "pea coat" (eBay 257848377232): really a single-breasted car coat, flat photos.
+- Pendleton tartan half-zip (eBay 327481837553): very Christmas red and green, and the board already has plenty of check flannels.
+- Pendleton brown quilted shirt jacket (eBay 267833881623): holes and a shrunk sleeve.
+- Mondo di Marco zigzag mohair cardigan (eBay 800961927855): sold Dec 2.
+- Uniqlo lambswool crew in "yellow": really goldenrod, too close to the mustard V-neck already on the board.
+- Dickies Eisenhower jackets ($59.99, XL in stock): too close to the new blouson. Dickies is a Shopify store (`/en-us/products/<handle>.js` works).
+- Grailed, Todd Snyder sale, Abercrombie: mostly $95 and up. Mango: blocked (403).
+
+**Watching:**
+
+- Dickies unlined Eisenhower jacket in charcoal or dark navy, $59.99.
+- Vintage London Fog Cowichan crew with a goose and canoe pattern, XL, eBay, $51.59: https://www.ebay.com/itm/196833979044 (no measurements checked yet).
+- Old Navy navy double-breasted pea coat, XL, eBay, $33.98: https://www.ebay.com/itm/840128910343
+- BEAMS Plus Fair Isle indigo vest, XL, eBay, $79.03 (seller has 24 feedback): https://www.ebay.com/itm/206738313270
+- Lands' End Drifter Guernsey sweater, from $44.97 with SNOWDAY.

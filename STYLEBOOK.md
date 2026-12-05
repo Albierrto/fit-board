@@ -154,3 +154,17 @@ Sources read: Style Uncut's summary of Die, Workwear!'s autumn/winter picks, MR 
 - **"Cold cowboy": 70s ski meets Western, Cowichan knits, denim shirts** (Die, Workwear!). Not on the board yet. A Rey Wear roll neck is in Watching; it needs measurements.
 - **Padded "heat bubble" jackets** (Die, Workwear!). Not on the board yet. Uniqlo's MA-1 was sold out in XL.
 - **Tip:** Vinted item pages are behind a human check again. Searching the catalog for the item's keywords and looking for its id works as a live check. ASOS product pages carry other products' variants, so read stock from `/api/product/catalogue/v4/stockprice` and match sizes to the variant ids.
+
+### 2026-12-04
+
+Sources read: Permanent Style "If you only owned five pieces of knitwear", Put This On "Bundle Up!", FLANNELS AW26 knitwear trends. Put This On's homepage and Die, Workwear!'s Substack wouldn't open directly this run, so reach them through a search result link next time. Next run, try a Popeye or Beams Plus lookbook, Throwing Fits and GQ.
+
+- **A plain crew in a real color goes with almost any pants** (Permanent Style on gray crews). Made the board: Uniqlo plum lambswool crew with his gray work pants.
+- **Dark brown knits with black or cream pants** (Permanent Style). The same logic works for plum: made the board under the tan work jacket with cream wool pants.
+- **Collared knits look best on their own, not over a shirt collar** ("too many collars", Permanent Style). Made the board: J.Crew Factory Fair Isle sweater polo worn over a tee, never over the oxford.
+- **Bordeaux and plum are this winter's colors, often as a turtleneck base layer** (FLANNELS). Made the board: plum crew. A wine turtleneck is still a gap.
+- **Black turtleneck as the calm base under something loud** (FLANNELS layering plus the board's one-loud-thing rule). Made the board: black merino turtleneck under his Novo cardigan.
+- **Short padded jackets** (Die, Workwear!'s heat bubble note from Dec 1, finally found in XL). Made the board: EG x Uniqlo PUFFTECH blouson over all cream.
+- **Cold cowboy: hand knits under denim** (Die, Workwear!). Made the board: Woolrich hand knit under his denim jacket with tan pants and Chelseas.
+- **A navy peacoat over a bright knit** (Put This On's yellow sweater and peacoat). Not on the board yet. The cheap XL peacoats found were Fair condition or not real peacoats.
+- **Tip:** an eBay listing page that has sold shows "This listing sold on ..." and no Buy It Now button (`[data-testid="x-bin-action"]`), so checking for that button is a reliable live test.
