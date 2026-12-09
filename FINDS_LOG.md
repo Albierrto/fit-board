@@ -434,3 +434,55 @@ New store this run: J.Crew Factory. Its product pages carry a `skus` map in the 
 - Old Navy navy double-breasted pea coat, XL, eBay, $33.98: https://www.ebay.com/itm/840128910343
 - BEAMS Plus Fair Isle indigo vest, XL, eBay, $79.03 (seller has 24 feedback): https://www.ebay.com/itm/206738313270
 - Lands' End Drifter Guernsey sweater, from $44.97 with SNOWDAY.
+
+## 2026-12-08 (scheduled hunt, afternoon)
+
+**Re-check:** all 93 buyable pieces in looks were checked on Dec 8 (Uniqlo stock API, ASOS stockprice API matched to each product's own variant sizes, H&M size buttons after the page finished loading, Old Navy/Gap size pickers, J.Crew Factory `skus` map, Lands' End size picker, eBay listing pages, Poshmark inventory status, Vinted item pages). Everything still in stock or live got `checked:'Dec 8'`. Price changes: Old Navy is on a big sale again (90s cords $27.49, ochre polo $27.99, walnut vest $19.99, rugby $21.99, red cable $14.97, cream workwear pants $13.47, cream long sleeve $17.49). Lands' End mock neck $47.98 with code SNOWING. Nice as Heck cardigan $47.49.
+
+**Fixed:** the Uniqlo souffle cardigan is sized in women's sizes on Uniqlo's page, so his size is XXL (same as men's XL). The mint one now says so, and XXL is in stock.
+
+**Removed (8 pieces, 9 looks):**
+
+- Banana Republic chocolate cable shawl cardigan (eBay 307311300623): ended by seller Dec 6. Its 7 looks were swapped, see below.
+- Marni x Uniqlo hooded windbreaker (eBay 198796308387): ended by seller Dec 6.
+- Vintage 70s thunderbird shawl cardigan (eBay 168857465935): sold Dec 5.
+- Marni x Uniqlo stripe cardigan (eBay 257825756286): sold Dec 5.
+- Teal argyle sweater vest (Poshmark): listing gone (404).
+- Uniqlo x JW Anderson green striped oxford: XL sold out.
+- Jack & Jones navy micro check flannel (ASOS): XL out of stock. "Barn Jacket Saturday" now uses his cream plaid flannel; the two other looks were dropped.
+- Gap olive stripe crew: XL sold out.
+- Old Navy black and russet faux leather loafers: in stock in 11 and 12 but not his 11.5. Swapped, see below.
+
+**Swapped instead of removed:**
+
+- The 12 looks that used the Old Navy black loafers now use secondhand G.H. Bass Weejuns Larson black penny loafers, US 11.5 D, eBay, $49.94 landed: https://www.ebay.com/itm/880141767703
+- "Quarter Zip + Loafers" now uses G.H. Bass Weejuns wine cordovan penny loafers, US 11.5 D, eBay, $48.32 landed: https://www.ebay.com/itm/117538746726
+- "Wine Cords + Loafers" became "Wine Cords + Desert Boots".
+- The brown shawl cardigan looks now use the BR Factory chocolate polo cardigan ("Chocolate Cardigan Over Black", "Cream Workwear", "Needles + Cardigan") or the Uniqlo camel souffle cardigan ("Brown Souffle + Oxford", "Cardigan + Blue", "Cardigan Club", "Cardigan + Oxford").
+
+**Added: 5 pieces, 6 brand new looks plus the swaps.** All in stock in his size on Dec 8. Secondhand prices are landed.
+
+- Clarks Originals desert boots, beeswax leather, crepe sole, US 11.5, very good condition, eBay, $44.38: https://www.ebay.com/itm/287312239414 (fills the brown lace-up boot gap)
+- G.H. Bass Weejuns black penny loafers, US 11.5, eBay, $49.94 (above)
+- G.H. Bass Weejuns wine cordovan penny loafers, US 11.5, eBay, $48.32 (above)
+- Banana Republic Factory herringbone knit polo cardigan, double chocolate, $55, about $41.25 with the extra 25% off at checkout: https://bananarepublicfactory.gapfactory.com/browse/product.do?pid=1181070011
+- Uniqlo souffle yarn relaxed cardigan, camel brown (color 34), $29.90, women's XXL: https://www.uniqlo.com/us/en/products/E485340-000/00?colorDisplayCode=34
+- New looks: Desert Boots + Work Jacket, Flannel Ripstop Desert Boots, Brown Fuzz + Light Blue, Wine Loafers + Honey, Ivy Overcoat, Chocolate Cardigan + Cream.
+
+**Passed on:**
+
+- Clarks desert boot (eBay 326339356332): a faded casual chukka, not the Originals shape.
+- Jos. A. Bank brown lambswool shawl cardigan (eBay 117038247957): small hole near the collar.
+- Joseph Abboud and Duluth "shawl" sweaters on eBay: pullovers, and one used an AI lifestyle photo.
+- BR Factory lofty shawl cardigan, brown heather: XL sold out again.
+- Uniqlo fluffy cashmere relaxed cardigan, yellow ($79.90): women's sizing and only goes to XL.
+- Uniqlo MA-1 blouson: XL sold out in every color.
+- Uniqlo cashmere turtleneck in red: $79.90 for a plain base layer.
+
+**Watching:**
+
+- Vintage Sherwood mohair cardigan, pale yellow, XL, Poshmark, $65.49 landed (no measurements, and 60s/70s XL often runs small): https://poshmark.com/listing/Vintage-Sherwood-Mohair-Wool-Cardigan-XL-Peach-Yellow-Grunge-Sweater-6b186c5f1b7e5005f4e466cb
+- Uniqlo Harrington jacket, dark brown (reads dark olive brown), $69.90, men's XL in stock.
+- Uniqlo washable milano ribbed skipper polo sweater, wine, $49.90.
+- Uniqlo low gauge cable sweater, natural, $39.90.
+- J.Crew Factory houndstooth crewneck ($74) and cotton cable-knit ($67): nice, pricier.

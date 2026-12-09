@@ -168,3 +168,15 @@ Sources read: Permanent Style "If you only owned five pieces of knitwear", Put T
 - **Cold cowboy: hand knits under denim** (Die, Workwear!). Made the board: Woolrich hand knit under his denim jacket with tan pants and Chelseas.
 - **A navy peacoat over a bright knit** (Put This On's yellow sweater and peacoat). Not on the board yet. The cheap XL peacoats found were Fair condition or not real peacoats.
 - **Tip:** an eBay listing page that has sold shows "This listing sold on ..." and no Buy It Now button (`[data-testid="x-bin-action"]`), so checking for that button is a reliable live test.
+
+### 2026-12-08
+
+Sources read: Men's Health with stylist Ted Stafford on winter trends (via AOL), Highsnobiety on BEAMS PLUS FW25, Ape to Gentleman "How To Wear Brown". Die, Workwear! and Blackbird Spyplane posts were paywalled. Next run, try Permanent Style, an Our Legacy or Story mfg. lookbook, and GQ directly.
+
+- **Practical Ivy: oxford, chinos, loafers, cable knits** (Men's Health / Ted Stafford). Made the board: "Ivy Overcoat" (oxford, khakis, wine Weejuns under his black overcoat) and wine loafers with honey and navy.
+- **Rugged country: flannel, work boots** (Men's Health). Made the board: Clarks desert boots with his work jacket, and with his cream flannel and olive ripstop.
+- **Match the loafer to the sweater** (old Ivy trick). Made the board: wine Weejuns with his burgundy quarter zip.
+- **Brown works over black, and with burnt orange, maroon, mustard, olive** (Ape to Gentleman). Made the board: chocolate polo cardigan over all black.
+- **Texture in brown: cord, suede, wool rather than flat cotton** (Ape to Gentleman). Made the board: fuzzy camel souffle cardigan in place of the shawl cardigan.
+- **BEAMS PLUS heavy layering** (puffer over quarter zip over sweater). Not on the board yet. His burgundy quarter zip under the EG puffer blouson would be a closet-plus-one idea.
+- **Tip:** Uniqlo "unisex" pages differ: most show "MEN" sizes, but the souffle cardigan and Uniqlo : C pieces show "WOMEN" sizes. Check the "Size:" label; for women's sizing his size is XXL. H&M size buttons all read "Out of stock" until the page finishes loading, so wait a few seconds before reading them. Shoes: Old Navy loafers skip half sizes, so 11.5 needs secondhand (Clarks and Bass are plentiful on eBay in 11.5 for $40 to $50).
