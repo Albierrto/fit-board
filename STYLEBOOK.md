@@ -180,3 +180,15 @@ Sources read: Men's Health with stylist Ted Stafford on winter trends (via AOL),
 - **Texture in brown: cord, suede, wool rather than flat cotton** (Ape to Gentleman). Made the board: fuzzy camel souffle cardigan in place of the shawl cardigan.
 - **BEAMS PLUS heavy layering** (puffer over quarter zip over sweater). Not on the board yet. His burgundy quarter zip under the EG puffer blouson would be a closet-plus-one idea.
 - **Tip:** Uniqlo "unisex" pages differ: most show "MEN" sizes, but the souffle cardigan and Uniqlo : C pieces show "WOMEN" sizes. Check the "Size:" label; for women's sizing his size is XXL. H&M size buttons all read "Out of stock" until the page finishes loading, so wait a few seconds before reading them. Shoes: Old Navy loafers skip half sizes, so 11.5 needs secondhand (Clarks and Bass are plentiful on eBay in 11.5 for $40 to $50).
+
+### 2026-12-11
+
+Sources read: Ape to Gentleman "The 7 Colours Every Stylish Man Should Be Wearing For Winter 2026" and "Pile On: The New Rules Of Winter Layering For 2026". FLANNELS "off-duty winter looks" turned out to be women's only. Next run, try GQ directly, Put This On through a search result, and a Beams Plus or Story mfg. lookbook.
+
+- **Royal blue knits against gray and dark brown** (Ape to Gentleman). Made the board: Uniqlo cornflower lambswool crew with brown herringbone pants, and under the black overcoat with gray pants.
+- **Pale blue oxford under a charcoal cardigan** (Ape to Gentleman layering). Made the board: Line of Trade Shetland shawl cardigan over his oxford with khakis.
+- **Cream knit under an olive overshirt** (Ape to Gentleman). Made the board: Uniqlo natural cable under the H&M dark green overshirt.
+- **Charcoal plays well with burgundy, forest green and burnt orange** (Ape to Gentleman). Made the board: charcoal shawl over his burgundy quarter zip.
+- **Texture does the work in a muted palette; outer layer longest; contrast between layers** (Ape to Gentleman). Kept to it: chunky cable under the smooth overcoat.
+- **Safety orange fleece under a charcoal coat** (Ape to Gentleman). Not on the board yet. Patagonia orange Synchilla is $150 and up secondhand; look for a cheaper orange fleece.
+- **Tip:** eBay search cards no longer match `li.s-card`; loop over every `li` that has an `/itm/` link instead. Vinted item pages are behind a Cloudflare check again, but catalog searches still confirm items. Old Navy product pages carry the size picker in the server HTML, so a plain fetch works. Uniqlo's `/products/<id>/price-groups/00/details` gives size and color names for the stock API.

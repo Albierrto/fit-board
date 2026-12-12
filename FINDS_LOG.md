@@ -486,3 +486,46 @@ New store this run: J.Crew Factory. Its product pages carry a `skus` map in the 
 - Uniqlo washable milano ribbed skipper polo sweater, wine, $49.90.
 - Uniqlo low gauge cable sweater, natural, $39.90.
 - J.Crew Factory houndstooth crewneck ($74) and cotton cable-knit ($67): nice, pricier.
+
+## 2026-12-11 (scheduled hunt, evening)
+
+**Re-check:** all 88 buyable pieces in looks were checked on Dec 11 (Uniqlo stock API, ASOS stockprice API matched to each product's own variant sizes, Old Navy size pickers from the product page HTML, BR Factory size picker, H&M size buttons, J.Crew Factory `skus` map, Lands' End size picker, eBay listing pages, Poshmark inventory status, Vinted catalog search). Everything still in stock or live got `checked:'Dec 11'`. Price changes: Uniqlo color block fleeces back up to $49.90, Uniqlo corduroy easy pants down to $39.90, Rebuild by Needles flannel $60 shipped, Old Navy cream workwear pants $13.97, red cable $19.47, ochre polo $19.99, H&M overshirts on sale (plaid $23.99, green twill $46.99, brown denim $37.99, navy cord $50.99, felted $50.99). J.Crew Factory turtleneck now shows $95.99 with "50% off everything" at checkout, so it is listed at $48 (was $36).
+
+**Removed (4 pieces, 4 looks):**
+
+- Uniqlo x JW Anderson buffalo flannels, blue/green and red/navy: XL sold out ("Blue-Green Buffalo", "Red Buffalo + Dusty Blue").
+- Vintage 80s Campus abstract cardigan (eBay 389372001580): sold Dec 9 ("Campus Cardigan + Cream").
+- Nice as Heck royal blue fuzzy cardigan (Poshmark): sold Dec 10 ("Royal Blue Fuzz + Brown").
+
+**Added: 5 pieces, 8 looks.** All in stock in his size on Dec 11. Secondhand prices are landed.
+
+- Uniqlo lambswool crew, cornflower blue (color 67), $39.90: https://www.uniqlo.com/us/en/products/E486071-000/00?colorDisplayCode=67
+- Uniqlo low gauge cable sweater, natural (men's XL), $39.90: https://www.uniqlo.com/us/en/products/E487943-000/00?colorDisplayCode=30
+- Uniqlo pleated wide pants, brown herringbone (reads olive brown), $49.90: https://www.uniqlo.com/us/en/products/E487233-000/00?colorDisplayCode=37
+- Line of Trade 100% Shetland wool shawl cardigan, charcoal navy, XL, excellent, eBay, $50.91 ($42.49 + $8.42): https://www.ebay.com/itm/336925465663
+- Vintage St. Croix Knits (for Jacobson's) abstract wool and mohair crew, teal, royal blue and black, XL, 25 in. pit to pit, Poshmark, about $31.49: https://poshmark.com/listing/6ad497828d409c86a618a83f
+- Looks: Blue Crew + Brown Herringbone, Blue Under the Overcoat, Fisherman Cable + Overcoat, Cream Cable + Green Overshirt, Charcoal Shawl + Oxford, Charcoal Over Burgundy, St. Croix + Black, St. Croix + Cream.
+- HUNT: Poshmark St. Croix and Coogi-style knits, eBay Shetland wool cardigans.
+
+New store tried: Muji US (Shopify `/products.json` works). XL knits are $70 to $90 and Japanese sizing, so nothing added.
+
+**Passed on:**
+
+- BEAMS+ patchwork tartan shirt (eBay 800288136684): about 22 in. pit to pit (tape photo in cm).
+- L.L.Bean Fair Isle loden roll neck NWT (eBay 227643998344): one flat photo only.
+- North Cape Norwegian crew (eBay 407318730988): spots on the front.
+- Wilsons suede shirt jacket (eBay 147685750989): Fair condition, missing buttons.
+- American Rag cord trucker with cream collar (eBay 206591201925): too close to his tan work jacket.
+- Merona and Old Navy peacoats: faded, or women's sizing.
+- Lord Jeff yellow shag mohair (Poshmark): holes. Le Moda purple zigzag mohair: too costume-y. Pact rust cords: tapered, salmon color.
+- Patagonia orange Synchilla snap-Ts: $150 and up.
+- Uniqlo Harrington, dark brown: reads olive taupe, too close to his taupe nylon jacket.
+- Lands' End Aran cable cardigan: product page 404.
+- Depop mohair cardigans in XL: mostly $140 and up.
+
+**Watching:**
+
+- Uniqlo washable milano ribbed skipper polo, wine, $49.90 (XL in stock).
+- Line of Trade Shetland shawl cardigan, second listing, dark charcoal, XL, eBay, $52.97: https://www.ebay.com/itm/840212841701
+- Hart Schaffner Marx olive mock neck, Italy, XL, eBay, $41.46: https://www.ebay.com/itm/327499313552
+- Lands' End lambswool crew, $39.98 with code FLURRY.
