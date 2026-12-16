@@ -192,3 +192,15 @@ Sources read: Ape to Gentleman "The 7 Colours Every Stylish Man Should Be Wearin
 - **Texture does the work in a muted palette; outer layer longest; contrast between layers** (Ape to Gentleman). Kept to it: chunky cable under the smooth overcoat.
 - **Safety orange fleece under a charcoal coat** (Ape to Gentleman). Not on the board yet. Patagonia orange Synchilla is $150 and up secondhand; look for a cheaper orange fleece.
 - **Tip:** eBay search cards no longer match `li.s-card`; loop over every `li` that has an `/itm/` link instead. Vinted item pages are behind a Cloudflare check again, but catalog searches still confirm items. Old Navy product pages carry the size picker in the server HTML, so a plain fetch works. Uniqlo's `/products/<id>/price-groups/00/details` gives size and color names for the stock API.
+
+### 2026-12-15
+
+Sources read: Ape to Gentleman "The Definitive Men's Winter Fashion Guide For 2026", MR PORTER "Why The Festive Sweater Will Look A Bit Different This Year", Men's Health "How to Layer This Winter" (via AOL). GQ and Put This On searches only turned up women's pieces. Next run, try Die, Workwear! through a search result, Permanent Style and a Kapital or Our Legacy lookbook.
+
+- **A houndstooth or check overcoat is the easy way to wear pattern** (Ape to Gentleman). Made the board: Old Navy houndstooth topcoat over his brown sweater and over all black.
+- **Festive knits in burgundy and forest green, not bright red** (MR PORTER). Made the board: wine Uniqlo skipper polo, burgundy-read J.Crew Factory houndstooth crew.
+- **Black and white Fair Isle with a long coat** (MR PORTER festive knit piece plus the "elevated basics" formula). Made the board: Gap black Fair Isle under his black overcoat with cream pants.
+- **Oxford under a chunky knit** (Ape to Gentleman). Made the board as a tip in "Houndstooth Knit Under the Coat".
+- **Insulating middle layer: a slim cardigan under the coat** (Men's Health). Already on the board through the shawl cardigan looks.
+- **Shearling-collar flight jacket** as the brown leather option. Made the board: Old Navy faux shearling flight jacket with navy wool pants.
+- **Tip:** Old Navy is running 50 to 60% off coats this week, and its coats (topcoat, peacoat, flight jacket) are the best value on the web right now. Check fabric: the peacoat is polyester. Uniqlo's sale colors use price group `01`; the `00` group returns nothing for them. H&M and Lands' End both returned 403 on every page from the built-in browser this run.

@@ -529,3 +529,56 @@ New store tried: Muji US (Shopify `/products.json` works). XL knits are $70 to $
 - Line of Trade Shetland shawl cardigan, second listing, dark charcoal, XL, eBay, $52.97: https://www.ebay.com/itm/840212841701
 - Hart Schaffner Marx olive mock neck, Italy, XL, eBay, $41.46: https://www.ebay.com/itm/327499313552
 - Lands' End lambswool crew, $39.98 with code FLURRY.
+
+## 2026-12-15 (scheduled hunt, evening)
+
+**Re-check:** every buyable piece in a look was checked on Dec 15 (Uniqlo stock API, ASOS stockprice API matched to each product's own variant sizes, Old Navy/BR Factory size pickers from the product page HTML, J.Crew Factory `skus` map, eBay listing pages, Poshmark `inventory.status`). Everything still in stock or live got `checked:'Dec 15'`. **Couldn't check this run:** H&M (403 Access Denied on every page), Lands' End (403), Vinted (Cloudflare check on item pages). Those pieces keep `checked:'Dec 11'` and must be confirmed or dropped by Dec 25. Price changes: Uniqlo F.Risso mock neck $19.90, F.Risso turtleneck $29.90, mustard 3D V-neck $19.90; Old Navy walnut vest $14.99; Clarks desert boots now $52.98 shipped ($42.99 + $9.99).
+
+**Removed (6 pieces, 5 looks):**
+
+- Line of Trade charcoal Shetland shawl cardigan (eBay 336925465663): ended by seller Dec 13. Swapped, see below.
+- G.H. Bass wine Weejuns (eBay 117538746726): sold Dec 15. Swapped, see below.
+- EG x Uniqlo PUFFTECH blouson (eBay 206641954701): sold Dec 11 ("Puffer Blouson + All Cream", "Puffer + Honey + Sky").
+- Vintage Crazy Horse geometric knit (Poshmark): not for sale anymore ("Geo Knit + Navy Wool").
+- ONLY & SONS black faux leather jacket (ASOS): XL out of stock. Swapped, see below.
+- Jack & Jones black worker jacket (ASOS): XL out of stock ("Black Worker", "Black Worker + Denim").
+
+**Swapped instead of removed:**
+
+- The two charcoal shawl looks now use a navy Line of Trade Shetland wool shawl cardigan, XL, eBay, $37.41 ($24.50 + $12.91): https://www.ebay.com/itm/327227635782. Renamed "Navy Shawl + Oxford" and "Navy Over Burgundy". (The second charcoal listing, eBay 840212841701, sold Dec 12.)
+- The three wine loafer looks now use G.H. Bass Weejuns Wayfarer burgundy penny loafers, US 11.5 D, good condition, eBay, $43.70 ($28 + $15.70): https://www.ebay.com/itm/257885972286
+- The four faux leather looks now use the Old Navy oversized faux leather jacket, black, $49.99: https://oldnavy.gap.com/browse/product.do?pid=1181596002
+
+**Added: 7 pieces plus the 3 swaps, 10 new looks.** All in stock in his size on Dec 15. Secondhand prices are landed.
+
+- Old Navy relaxed long twill topcoat, gray and brown houndstooth (Dark Walnut), $47.99: https://oldnavy.gap.com/browse/product.do?pid=907468002
+- Old Navy faux shearling flight jacket, dark brown, $49.99: https://oldnavy.gap.com/browse/product.do?pid=1181600002
+- J.Crew Factory 100% cotton houndstooth crewneck, navy/charcoal/burgundy, $59: https://factory.jcrew.com/p/mens/categories/clothing/sweaters/crewneck/100-cotton-houndstooth-crewneck-sweater/CO380
+- Uniqlo washable milano ribbed skipper polo sweater, wine, $29.90 (sale price group 01): https://www.uniqlo.com/us/en/products/E482325-000/01?colorDisplayCode=18
+- Uniqlo x F.Risso 3D knit V-neck, striped, brown, $19.90: https://www.uniqlo.com/us/en/products/E492577-000/00?colorDisplayCode=37
+- Gap relaxed Fair Isle crew sweater, black, $35: https://www.gap.com/browse/product.do?pid=1185340002
+- Vintage TJW by Mervyn's thunderbird jacquard crew, navy and white, XL, 25 in. pit to pit, Poshmark, $41.49: https://poshmark.com/listing/Vintage-80s-90s-TJW-by-Mervyns-Navy-White-Thunderbird-Knit-Sweater-Crewneck-6af8ce047625b1b99d29f0cd
+- Looks: Houndstooth Topcoat + Brown, Houndstooth Over Black, Flight Jacket + Navy, Houndstooth Knit Under the Coat, Houndstooth Knit + Wine Loafers, Wine Skipper + Cream, Wine Under the Overcoat, Striped V + Light Blue, Thunderbird Under the Work Jacket, Black Fair Isle + Overcoat.
+- HUNT: Poshmark southwestern and thunderbird knits in XL, Grailed houndstooth and check overcoats.
+- Drawing: `leather` layers now take `collar` (drawn fuzzy, for shearling collars).
+
+New store this run: Gap mainline is back (Fair Isle crew). Uniqlo sale colors live in price group `01`, not `00`, so query both.
+
+**Passed on:**
+
+- Croft & Barrow striped wool/mohair zip cardigan (Poshmark, $25.49): tape photo shows about 23 in. pit to pit.
+- Serac 80s wool ski sweater (Poshmark): 24 in. and the seller says slim fit.
+- Lorenzo Della Rocca plaid cable cardigan (Poshmark): stains and holes at the cuffs.
+- Old Navy double-breasted peacoat, navy, $49.99: looks right in photos but it is 100% polyester. Watching.
+- Old Navy chenille crew, curry red: too close to the red cable crew already on the board.
+- BR Factory merino striped crew, brown ($20 after the extra 25%): too close to the new F.Risso striped V-neck.
+- Uniqlo souffle cardigan in wine, merino blend crew in dark purple, low gauge cable in dark brown: XL sold out.
+- eBay searches after about 40 requests hit the "Pardon Our Interruption" check and then 403s; it cleared once on its own after a few seconds.
+
+**Watching:**
+
+- Old Navy double-breasted classic peacoat, navy, $49.99 (polyester): https://oldnavy.gap.com/browse/product.do?pid=1181594002
+- Vintage 70s Cowichan ram cable crew, off white, XL, 24 in., acrylic, Poshmark, $36.49.
+- J.Crew Factory lambswool button-neck sweater in ocean blue donegal, $63.
+- Uniqlo souffle yarn crew, green (men's XL), $29.90.
+- Gap corduroy shirt jacket, khaki tan, $44.
