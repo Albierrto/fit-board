@@ -204,3 +204,16 @@ Sources read: Ape to Gentleman "The Definitive Men's Winter Fashion Guide For 20
 - **Insulating middle layer: a slim cardigan under the coat** (Men's Health). Already on the board through the shawl cardigan looks.
 - **Shearling-collar flight jacket** as the brown leather option. Made the board: Old Navy faux shearling flight jacket with navy wool pants.
 - **Tip:** Old Navy is running 50 to 60% off coats this week, and its coats (topcoat, peacoat, flight jacket) are the best value on the web right now. Check fabric: the peacoat is polyester. Uniqlo's sale colors use price group `01`; the `00` group returns nothing for them. H&M and Lands' End both returned 403 on every page from the built-in browser this run.
+
+### 2026-12-18
+
+Sources read: Ape to Gentleman with Luca Faloni "3 Go-To Looks For Winter 2026", MR PORTER "The Elevated Essentials Every Man Should Have This Winter", The Prep Club "The Subtle Layer". Kaptain Sunshine FW26 coverage was all photos with no styling text, and FLANNELS winter formulas were women's only. Next run, try Die, Workwear! through a search result, Permanent Style directly and a Beams Plus or Our Legacy lookbook.
+
+- **A bright fleece as the middle layer under a dark coat** (Ape to Gentleman's safety orange note, finally found cheap). Made the board: Uniqlo burnt orange snap fleece under his black overcoat.
+- **Crewneck over an oxford, collar just showing** (The Prep Club). Made the board: butter yellow cashmere over his pale blue oxford.
+- **A soft yellow knit with blue is the deliberate clash** (Nov 19 note, still open until now). Made the board: butter cashmere with navy wool pants, and under his denim jacket.
+- **Green crew in place of a shirt under a navy blazer, blue knit with walnut chinos** (Luca Faloni). Not on the board yet. A secondhand navy blazer would unlock the first; the board already covers blue with brown.
+- **Deck jacket: longer than a bomber, shorter than a field jacket, in muted olive, navy or brown** (MR PORTER). Not on the board yet; the cheap XL ones were too close to his work jacket.
+- **Breton stripes under a heavy cable knit** (The Prep Club). Not on the board yet. A men's XL Breton long sleeve under the natural cable would do it.
+- **Designer collab secondhand is the cheap way into "zany"**: Uniqlo x Marni pieces resell around $60. Made the board: Marni utility jacket.
+- **Tip:** Old Navy, Gap, BR Factory, H&M and Lands' End all return 403 from the built-in browser now. Poshmark search HTML can be fetched and parsed with DOMParser (`div[data-et-prop-listing_id]`), which is much faster than navigating. eBay 403s after about 20 item fetches; spacing them 4 seconds apart got through the rest.

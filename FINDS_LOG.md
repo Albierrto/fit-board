@@ -582,3 +582,40 @@ New store this run: Gap mainline is back (Fair Isle crew). Uniqlo sale colors li
 - J.Crew Factory lambswool button-neck sweater in ocean blue donegal, $63.
 - Uniqlo souffle yarn crew, green (men's XL), $29.90.
 - Gap corduroy shirt jacket, khaki tan, $44.
+
+## 2026-12-18 (scheduled hunt, evening)
+
+**Re-check:** every buyable piece in a look was checked on Dec 18 where the store allowed it (Uniqlo stock API, ASOS stockprice API matched to each product's own variant sizes, J.Crew Factory `skus` map by color, eBay listing pages for the `x-bin-action` button, Poshmark `inventory.status`). Everything still in stock or live got `checked:'Dec 18'`. **Couldn't check this run:** Old Navy, Gap, BR Factory, H&M and Lands' End (403 Access Denied on every page), Vinted (Cloudflare check). Old Navy/Gap/BR Factory pieces keep `checked:'Dec 15'` (drop by Dec 29 if still unchecked); H&M, Lands' End and Vinted keep `checked:'Dec 11'` and must be confirmed or dropped by Dec 25. Price changes: Uniqlo color block fleeces down to $29.90, Uniqlo corduroy easy pants back up to $49.90. The Needles track pants listing now shows $84 before shipping (landed price left at $107.15 until shipping can be re-read; eBay started 403ing).
+
+**Removed (2 pieces, 4 looks):**
+
+- Uniqlo lambswool crew, deep plum: men's XL sold out ("Plum Under the Work Jacket", "Plum + Gray").
+- Uniqlo washable milano skipper polo, wine: men's XL sold out ("Wine Skipper + Cream", "Wine Under the Overcoat").
+
+**Added: 4 pieces, 8 looks.** All in stock in his size on Dec 18. Secondhand prices are landed.
+
+- Uniqlo fleece button-up pullover, burnt orange (color 26, men's XL), $39.90: https://www.uniqlo.com/us/en/products/E487929-000/00?colorDisplayCode=26
+- Uniqlo x Marni utility jacket, khaki olive with dark contrast stitching, XL, about 27 in. pit to pit, Poshmark, $66.49 ($60 + $6.49): https://poshmark.com/listing/UNIQLO-x-MARNI-Utility-Military-Jacket-Olive-Green-Mens-XL-Pocket-Workwear-6b1e530813a647f9f761dcbe
+- L.L.Bean chamois shirt, traditional fit, navy/burgundy/gold horizontal stripe, $49.99 (was $74.95): https://www.llbean.com/llb/shop/124605?page=mens-chamois-shirt-stripe-mens-regular
+- Uniqlo 100% cashmere crew, butter yellow (color 41), $69.90: https://www.uniqlo.com/us/en/products/E450543-000/00?colorDisplayCode=41
+- Looks: Orange Fleece Under the Coat, Orange Fleece + Navy, Marni Utility + Honey, Marni Utility + Brown, Chamois Stripe + Cream, Open Chamois Over Black, Butter Cashmere + Oxford, Butter + Denim.
+- HUNT: Poshmark Uniqlo designer collabs in XL, Depop Missoni knits in XL.
+- New store this run: L.L.Bean (product pages load in the built-in browser; pick a size and the delivery date shows).
+
+**Passed on:**
+
+- Missoni orange label space-dyed V cardigan (Poshmark, $68): seller says 23 in. pit to pit.
+- Other Missoni cardigans from the same Poshmark seller: no measurements. "Missoni" black chevron cardigan: Missoni for Target.
+- American Eagle sherpa canvas deck jacket (Poshmark, $60): too close to his tan work jacket.
+- ASOS DESIGN "premium mohair" crews ($78.99): only 12% mohair, 62% nylon. ASOS green and blue rugby polo ($47.99): 100% acrylic.
+- Uniqlo men's souffle yarn crew in blue ($29.90): too close to the cornflower lambswool already on the board. Uniqlo cashmere in purple: reads lavender, not plum.
+- Topman brown and teal brushed check overshirt: XL sold out. Uniqlo double face check blazer: women's, low stock.
+- Todd Snyder sale: almost all summer shirts, and product pages sit behind a Cloudflare check. Taylor Stitch last call: little left in XL that fits winter.
+- Abercrombie (client challenge), Urban Outfitters (full price), no connected Chrome to try the blocked Gap family stores.
+
+**Watching:**
+
+- Uniqlo cashmere crew in orange or dark green, $69.90 (XL in stock).
+- L.L.Bean Classic Ragg Wool henley, $69.99.
+- Uniqlo heather flannel shirt in brown or wine, $49.90.
+- HUF navy and teal colorblock mohair-blend cardigan, XL, Poshmark, $36.49 landed (no measurements): https://poshmark.com/listing/6a2472eeb14a06b0628c2cc6
