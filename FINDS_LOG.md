@@ -619,3 +619,49 @@ New store this run: Gap mainline is back (Fair Isle crew). Uniqlo sale colors li
 - L.L.Bean Classic Ragg Wool henley, $69.99.
 - Uniqlo heather flannel shirt in brown or wine, $49.90.
 - HUF navy and teal colorblock mohair-blend cardigan, XL, Poshmark, $36.49 landed (no measurements): https://poshmark.com/listing/6a2472eeb14a06b0628c2cc6
+
+## 2026-12-22 (scheduled hunt, evening)
+
+**Re-check:** every buyable piece in a look was checked on Dec 22 (Uniqlo stock API, ASOS stockprice API matched to each product's own variant sizes, Old Navy/Gap/BR Factory size pickers from the product page HTML, H&M size buttons after the page finished loading, J.Crew Factory `skus` map, L.L.Bean and Lands' End size pickers, eBay listing pages for the `x-bin-action` button, Poshmark `inventory.status`, Vinted catalog search). All the stores that 403'd on Dec 15 and Dec 18 loaded again this run. Everything still in stock or live got `checked:'Dec 22'`. Price changes: Old Navy houndstooth topcoat $59.99, 90s cords $38.49, ochre polo $27.99, rugby $27.49, walnut vest $19.99, cream long sleeve $20.99; Gap black Fair Isle $44; BR Factory chocolate polo cardigan $44 after the extra 20%; H&M green overshirt $54.99, plaid overshirt $19.99 on sale, cable zip and felted overshirt $59.99; Uniqlo corduroy easy pants $39.90; Sears argyle cardigan $24.04; Grayers rust shawl $61.48; vintage damask shirt $40.27; EG fleece $43.69; EG Loiter $210.42; Homme Plissé $207.63.
+
+**Removed (12 pieces, 18 looks):**
+
+- Jack & Jones dark olive cord overshirt (ASOS): XL out of stock ("Cord Shirt + Honey", "Olive Cord").
+- Vintage Woolrich hand knit (eBay 860163281619): ended by seller Dec 20 ("Cold Cowboy", "Hand Knit + Cream").
+- Basketcase checkerboard mohair cardigan (Poshmark): listing gone (404) ("Checkerboard Cardigan").
+- H&M brown denim overshirt and navy cord workwear overshirt: XL out of stock ("Brown Denim Overshirt", "Navy Cord Workwear").
+- J.Crew Factory navy Fair Isle sweater polo: only S and M left ("Fair Isle Polo + Cream", "Fair Isle Polo + Khakis").
+- L.L.Bean striped chamois shirt: XL sold out ("Chamois Stripe + Cream", "Open Chamois Over Black").
+- Lands' End donegal button mock neck: the page now only offers a Tall evergreen version ("Donegal Mock + Work Jacket").
+- Vinted Gap field jacket, Gordon & Ferguson leather bomber and Stussy swirl knit: no longer in any Vinted catalog search, treated as sold (6 looks).
+- J.Crew Factory black merino turtleneck: still in stock but now $95.99 with no checkout deal. Swapped, see below.
+
+**Swapped instead of removed:** the two black turtleneck looks ("Black Turtleneck + Novo", "Tan Over Black") now use a Lachlan merino wool blend turtleneck, black, new with tags, XL, eBay, $29.26 ($20.57 + $8.69): https://www.ebay.com/itm/336936355960
+
+**Added: 4 pieces plus the swap, 8 looks.** All in stock in his size on Dec 22. Secondhand prices are landed.
+
+- Vintage 2006 Adidas Originals track jacket, chocolate brown with cream trim and gold stripes, XL, 24 in. pit to pit, small thread pull, eBay, $67.76 ($59.95 + $7.81): https://www.ebay.com/itm/407388027103
+- Eddie Bauer 650 down puffer vest, dark brown and ochre two-tone, XL, 52 in. chest, eBay, $37.56 ($28.88 + $8.68): https://www.ebay.com/itm/127986952717
+- Brooks Brothers merino shawl collar cardigan, navy with Fair Isle front, XL, about 25 in. pit to pit (tape photo), Poshmark, $61.49: https://poshmark.com/listing/Brooks-Brothers-Cardigan-XL-Multicolor-Shawl-Collar-Fair-Isle-Merino-Wool-6ac4468530122a13ee94f7d2
+- Old Navy cotton crew sweater, navy with white stripes, XL, 25.5 in. pit to pit, Poshmark, $27.49: https://poshmark.com/listing/Old-Navy-Mens-XL-Navy-Blue-White-Striped-Crew-Neck-100-Cotton-Knit-Sweater-6afade843fce2b7eb64bb867
+- Looks: Brown Track Top + Cream, Track Top + Navy Wool, Puffer Vest + Flannel, Puffer Vest + Navy Waffle, Fair Isle Shawl + Cream, Fair Isle Shawl + Oxford, Stripes Under the Work Jacket, Stripe Knit + Cream.
+- HUNT: Poshmark vintage track jackets in XL, Grailed Fair Isle cardigans, eBay vintage down vests.
+- gifts.html top picks: the Brooks Brothers cardigan and the Adidas track jacket replaced the two pieces that sold.
+
+**Passed on:**
+
+- Vintage Head 70s track jacket, cream with orange and blue (eBay 377645316626, $26): listed under women's, no measurements.
+- Adidas orange 3-stripe track jacket (eBay 137776060040): shiny neon orange, and the board already has an orange fleece.
+- St. John's Bay cream cord barn jacket (eBay 137880505931): too close to his tan work jacket.
+- Eddie Bauer khaki down vest (eBay 840174245349): plain, flat color. The two-tone one won.
+- Peter Millar merino cashmere Fair Isle cardigan (Poshmark, $44): several holes.
+- Banana Republic navy striped cotton crew (Poshmark): 23 in. pit to pit.
+- Dickies union jacquard sweater: big logo graphic. Abercrombie: basics mostly $60 and up. Arket: redirects to the international site. COS: "high interest" error page.
+- Uniqlo women's cashmere turtleneck ($59.90), corduroy short jacket and fleece vests: women's or kids' line.
+
+**Watching:**
+
+- Uniqlo unisex souffle yarn polo sweater, navy, $29.90 (XL in stock).
+- Vintage Aigle brown striped raglan track jacket, XL, eBay, $32.80 landed: https://www.ebay.com/itm/801046529856 (no photos checked yet).
+- Dickies long sleeve flannel work shirt, Aged Brick, $29.95 (XL in stock).
+- Maria Lammi hand-made Finnish Nordic cardigan, XL, Poshmark, $65 (loud cardigan slot is already covered by his Novo).

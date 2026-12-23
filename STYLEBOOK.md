@@ -217,3 +217,14 @@ Sources read: Ape to Gentleman with Luca Faloni "3 Go-To Looks For Winter 2026",
 - **Breton stripes under a heavy cable knit** (The Prep Club). Not on the board yet. A men's XL Breton long sleeve under the natural cable would do it.
 - **Designer collab secondhand is the cheap way into "zany"**: Uniqlo x Marni pieces resell around $60. Made the board: Marni utility jacket.
 - **Tip:** Old Navy, Gap, BR Factory, H&M and Lands' End all return 403 from the built-in browser now. Poshmark search HTML can be fetched and parsed with DOMParser (`div[data-et-prop-listing_id]`), which is much faster than navigating. eBay 403s after about 20 item fetches; spacing them 4 seconds apart got through the rest.
+
+### 2026-12-22
+
+Sources read: Men's Health winter trends with stylist Ted Stafford (via AOL), Ape to Gentleman "5 Stylish Corduroy Jackets For Autumn/Winter 2026", Permanent Style's Christmas gift list 2026 (little usable for outfits). Who What Wear's knitwear trends were women's only, and Hypebeast's Tokyo FW26 street style had no specific looks. Next run, try Die, Workwear! through a search result again, Throwing Fits, and a Kaptain Sunshine or Beams Plus lookbook with text.
+
+- **Retro athletic: track jackets in earthy colors (brown, burnt orange, mustard, forest green, cream)** (Men's Health / Ted Stafford). Made the board: 2006 Adidas brown and cream track jacket over all cream, and over honey with navy wool pants. Pair with drapey trousers so it doesn't read as gym clothes. Skip neon and shiny black-and-white.
+- **Country man: flannel, then a puffer vest, then boots** (Men's Health). Made the board: two-tone Eddie Bauer down vest over his cream flannel with olive ripstop and Chelseas.
+- **Ivy prep: patterned knits and cardigans over oxfords, with chinos or cords** (Men's Health). Made the board: Brooks Brothers Fair Isle shawl cardigan over his oxford with khakis.
+- **Statement cord jacket (yellow, red, royal blue) in an otherwise simple outfit; cream cord over a dark outfit** (Ape to Gentleman). Not on the board yet. His red cord shirt jacket covers red; the cream cord barn jackets found were too close to his work jacket.
+- **Breton stripes under rugged outerwear** (Prep Club note from Dec 18, finally found in XL). Made the board: navy and white striped crew under his tan work jacket.
+- **Tip:** every store that 403'd last run (Old Navy, Gap, BR Factory, H&M, Lands' End) loaded fine this run. Abercrombie loads too now. Poshmark listing pages fetched as HTML can show `"status":"available"` from recommended items even when the listing is gone (404), so check the HTTP status first. The Uniqlo product search API ignores the gender filter; read `genderCategory` from the details call.

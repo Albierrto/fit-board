@@ -7,7 +7,7 @@ const path = require('path');
 
 const root = path.resolve(__dirname, '..');
 // Hand-picked favorites, shown first in their section with a "Top pick" chip.
-const PICKS = ['ufMock', 'grayersRust', 'bcChecker', 'clarksDesert', 'bassWine', 'abCardi', 'pendTeal', 'uqCordWine', 'afBomber', 'kenzoShirt', 'egDuffle', 'wwHandKnit', 'onHoundCoat', 'tjwBird'];
+const PICKS = ['ufMock', 'grayersRust', 'bbFairShawl', 'clarksDesert', 'bassWine', 'abCardi', 'pendTeal', 'uqCordWine', 'afBomber', 'kenzoShirt', 'egDuffle', 'adTrack', 'onHoundCoat', 'tjwBird'];
 // Left off the gift list because he already owns something very close (Nov 20). They can stay on the board.
 const SKIP = {
   teeW: 'he has white and cream tees',
