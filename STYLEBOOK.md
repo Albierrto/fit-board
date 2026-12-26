@@ -41,7 +41,7 @@ Updated Nov 19 from photos he sent. The keys match the `mine:true` entries in in
   - Tan canvas work jacket with a cream corduroy collar. His strongest piece.
   - Denim jacket (FF.LA).
   - Taupe nylon jacket (FF.LA), regular length.
-  - Medium gray overcoat (the key is still `myCoatBlack`; it was listed as black until Dec 26).
+  - Heather gray wool overcoat, light to medium gray with black buttons, matched to his photo (the key is still `myCoatBlack`; it was listed as black until Dec 26).
   - Light stone zip jacket.
 - **Shoes:** white sneakers, black Uggs (listed as brown until Dec 26), and dark brown faux leather Chelsea boots (Chaps, bought Dec 2).
 
