@@ -228,3 +228,15 @@ Sources read: Men's Health winter trends with stylist Ted Stafford (via AOL), Ap
 - **Statement cord jacket (yellow, red, royal blue) in an otherwise simple outfit; cream cord over a dark outfit** (Ape to Gentleman). Not on the board yet. His red cord shirt jacket covers red; the cream cord barn jackets found were too close to his work jacket.
 - **Breton stripes under rugged outerwear** (Prep Club note from Dec 18, finally found in XL). Made the board: navy and white striped crew under his tan work jacket.
 - **Tip:** every store that 403'd last run (Old Navy, Gap, BR Factory, H&M, Lands' End) loaded fine this run. Abercrombie loads too now. Poshmark listing pages fetched as HTML can show `"status":"available"` from recommended items even when the listing is gone (404), so check the HTTP status first. The Uniqlo product search API ignores the gender filter; read `genderCategory` from the details call.
+
+### 2026-12-25
+
+Sources read: BRUTUS "My Rules for Down" (stylist Naoki Ikeda and Beams Plus buyer Shigeru Kaneko), Ape to Gentleman "12 Trending Men's Fashion Pieces For Winter 2026", FashionBeans "What To Wear In December". Die, Workwear! and Throwing Fits searches only turned up older roundups. Next run, try Permanent Style directly, Put This On through a search result, and an Our Legacy or Story mfg. lookbook.
+
+- **A bright cropped puffer over a dark sweater** (FashionBeans, burnt orange). Made the board: Uniqlo orange down volume jacket over his charcoal waffle and black pants.
+- **Wide pants with a short jacket on top** (Ape to Gentleman: bomber, track top or trucker over baggy trousers). Made the board: the orange down jacket with the wide navy wool pants.
+- **Suede jacket, check shirt and corduroy, the 60s folk look** (Ape to Gentleman). Made the board: tan suede shirt jacket over his cream flannel with coffee cords. Skip the bootcut jeans part.
+- **Ametora: flannel, denim jacket and boots, without the cowboy costume** (Ape to Gentleman). Made the board: moc toe boots with his denim jacket, flannel and khakis.
+- **Down under a chunky knit, and under-layers that repeat the jacket's colors** (BRUTUS, Ikeda and Kaneko). Not on the board yet. His EB down vest under a low-gauge cardigan would try the first.
+- **Furry knits (alpaca, mohair, shaggy fleece) and embroidered chore jackets** (Ape to Gentleman). Not on the board yet. The cheap embroidered chore jackets found were logo or Y2K pieces.
+- **Tip:** eBay listing photos download straight into the workspace (`i.ebayimg.com/images/g/<id>/s-l500.jpg`), so build a contact sheet and look at every photo instead of zooming one at a time. Long eBay loops stall when the browser tab is hidden; run batches of about 12 with 3.5 s spacing in one call. Vinted item pages return 403 again, but catalog searches still find live items.

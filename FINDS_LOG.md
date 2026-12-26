@@ -665,3 +665,37 @@ New store this run: Gap mainline is back (Fair Isle crew). Uniqlo sale colors li
 - Vintage Aigle brown striped raglan track jacket, XL, eBay, $32.80 landed: https://www.ebay.com/itm/801046529856 (no photos checked yet).
 - Dickies long sleeve flannel work shirt, Aged Brick, $29.95 (XL in stock).
 - Maria Lammi hand-made Finnish Nordic cardigan, XL, Poshmark, $65 (loud cardigan slot is already covered by his Novo).
+
+## 2026-12-25 (scheduled hunt, evening)
+
+**Re-check:** every buyable piece in a look was checked on Dec 25 (Uniqlo stock API, ASOS stockprice API matched to each product's own variant sizes, Old Navy size pickers from the product page HTML, Gap and BR Factory size pickers on the page, H&M JSON-LD offers and size buttons, J.Crew Factory `skus` map, eBay listing pages for the `x-bin-action` button, Poshmark HTTP status plus `inventory.status`, Vinted catalog search since item pages 403). Everything still in stock or live got `checked:'Dec 25'`. Price changes: Uniqlo corduroy easy pants (olive, wine) $29.90; ASOS burgundy overcoat $96.75, gray check harrington $39, blue and brown check sweater $47.99, black merino henley $35.99; Issey Miyake orange shirt about $102.20 landed; Needles rebuild $67.47 landed. The wine Bass loafers listing is live but the seller is away until Dec 27.
+
+**Removed (2 pieces, 3 looks):**
+
+- ASOS DESIGN oversized green suede harrington: XL out of stock ("Green Suede Harrington").
+- Old Navy navy and white striped crew (Poshmark): listing gone (404) ("Stripes Under the Work Jacket", "Stripe Knit + Cream").
+- Also dropped 8 pieces that were in no look and last checked Dec 8, more than 14 days ago: knitHenEcru, bomberB, bomberBrown, cordsBeige, egBedford, hmJacquard, uqDenim, sambaBlack (and the two unused `up:` references to the bombers).
+
+**Added: 4 pieces, 8 looks.** All in stock in his size on Dec 25. Secondhand prices are landed.
+
+- Uniqlo light down volume jacket, orange (color 26, men's XL), $79.90: https://www.uniqlo.com/us/en/products/E486177-000/00?colorDisplayCode=26
+- Uniqlo smooth cotton full-zip cardigan, forest green (color 54, women's XXL in stock, XL also in stock), $49.90: https://www.uniqlo.com/us/en/products/E487005-000/00?colorDisplayCode=54
+- Junction West tan suede leather shirt jacket, XL, excellent condition, eBay, $45.62 ($34.99 + $10.63): https://www.ebay.com/itm/920290688928
+- Vintage 80s Eddie Bauer leather moc toe hiking boots 10263, brown, lug sole, US 11.5 M, good used condition, eBay, $33.98 ($20.99 + $12.99): https://www.ebay.com/itm/206079568277. Fills the rugged brown lace-up boot gap.
+- Looks: Orange Down + Charcoal, Orange Down + Navy Wool, Green Zip Knit + Oxford, Green Zip Knit + Cream, Suede Shirt + Flannel + Cords, Suede Shirt Over Black, Moc Toes + Work Jacket, Moc Toes + Denim + Flannel.
+- HUNT: eBay vintage moc toe boots in 11.5, Poshmark suede shirt jackets in XL.
+- gifts.html top picks: added the moc toe boots and the suede shirt jacket.
+
+**Passed on:**
+
+- Uniqlo souffle relaxed cardigan in wine: XL and XXL sold out. Uniqlo PUFFTECH jacket in wine: fine, but the orange down jacket is the stronger version of the idea.
+- Hathaway for Jack Nicklaus red mohair blend cardigan (eBay 128195375163, $26.66): 70% acrylic, first photo is a generated model shot, no measurements.
+- Harbour Classics gray diamond cardigan (eBay 307110987213): acrylic and nylon, reads cheap.
+- Wilsons taupe suede trucker (eBay 147685750989): Fair condition. Gap brown suede shirt jacket (eBay 840198559545, $78.41): blotchy, worn suede. Knightsbridge tan suede chore coat (eBay 206783511033): too close to his tan work jacket.
+- J.Crew Factory sweaters: nothing new under $60 that beats what is on the board.
+
+**Watching:**
+
+- Brian MacNeil 60s red lambswool and mohair zip cardigan, XL, eBay, about $35 plus shipping, needs a clear pit to pit: https://www.ebay.com/itm/801063971522
+- Uniqlo PUFFTECH vest in yellow, $49.90 (XL in stock), for the Beams Plus colorful down idea.
+- Vintage Duck Head moc toe boots, 11.5 EE, eBay, about $42 landed: https://www.ebay.com/itm/860045015806
