@@ -699,3 +699,9 @@ New store this run: Gap mainline is back (Fair Isle crew). Uniqlo sale colors li
 - Brian MacNeil 60s red lambswool and mohair zip cardigan, XL, eBay, about $35 plus shipping, needs a clear pit to pit: https://www.ebay.com/itm/801063971522
 - Uniqlo PUFFTECH vest in yellow, $49.90 (XL in stock), for the Beams Plus colorful down idea.
 - Vintage Duck Head moc toe boots, 11.5 EE, eBay, about $42 landed: https://www.ebay.com/itm/860045015806
+
+## 2026-12-26 (closet update from Bort)
+
+- His overcoat is medium gray, not black. `myCoatBlack` now draws gray, and all 20 coat looks were reworded (four renamed: Gray Coat + Cream Wool, Gray Coat + Light Blue, Gray Coat Over Floral, Gray Overcoat, All Black, Green Under the Gray Coat).
+- New in his closet: Old Navy baggy workwear pants in brown (`onWorkBrown`) and black (`onWorkBlack`), and an Old Navy brown crew with cream zigzag bands (`myZigzagKnit`).
+- Added 7 closet looks: Zigzag Knit + Cream, Zigzag Knit + Light Blue, Zigzag Under the Gray Coat, Work Jacket + Black Workwear, Brown Workwear + Navy Waffle, Denim Jacket + Brown Workwear, Gray Coat + Black Workwear.

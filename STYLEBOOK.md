@@ -25,7 +25,7 @@ Updated Nov 19 from photos he sent. The keys match the `mine:true` entries in in
   - Tees: oversized brown (Old Navy), oversized black, heather gray heavyweight, cream, white with a small chest patch, mint ribbed knit.
   - Long sleeves: honey and dusty blue oversized (Old Navy), sage, olive henley, navy waffle.
   - Waffle crews (American Eagle): dark green and charcoal.
-  - Sweaters: brown sweater (Old Navy), burgundy quarter zip.
+  - Sweaters: brown sweater (Old Navy), burgundy quarter zip, brown crew with cream zigzag bands (Old Navy, Dec 26).
   - Shirts: cream plaid flannel (FF.LA), pale blue oxford (FF.LA), black floral print shirt.
   - White hoodie with a small chest logo and a big back print. Keep it to chill looks.
   - Vintage 80s Novo mohair blend cardigan: black body, teal panels, blue and pink abstract pattern (bought Nov 20). His loud cardigan slot is now covered, so wear it over plain black, cream, white or gray.
@@ -33,7 +33,7 @@ Updated Nov 19 from photos he sent. The keys match the `mine:true` entries in in
   - Light blue and dark navy wide wool drawstring pants (Uniqlo).
   - Cream baggy wool drawstring pants (same dressy drape as the Uniqlo wool pants).
   - Olive and black ripstop drawstring pants (All in Motion).
-  - Tan baggy workwear pants (Old Navy).
+  - Baggy workwear pants (Old Navy) in tan, brown and black (brown and black added Dec 26).
   - Khaki chinos, slate blue chinos, gray work pants.
   - Jeans: blue, black and gray (American Eagle). Use these sparingly.
 - **Jackets:**
@@ -41,7 +41,7 @@ Updated Nov 19 from photos he sent. The keys match the `mine:true` entries in in
   - Tan canvas work jacket with a cream corduroy collar. His strongest piece.
   - Denim jacket (FF.LA).
   - Taupe nylon jacket (FF.LA), regular length.
-  - Black overcoat.
+  - Medium gray overcoat (the key is still `myCoatBlack`; it was listed as black until Dec 26).
   - Light stone zip jacket.
 - **Shoes:** white sneakers, brown Uggs, and dark brown faux leather Chelsea boots (Chaps, bought Dec 2).
 
@@ -240,3 +240,8 @@ Sources read: BRUTUS "My Rules for Down" (stylist Naoki Ikeda and Beams Plus buy
 - **Down under a chunky knit, and under-layers that repeat the jacket's colors** (BRUTUS, Ikeda and Kaneko). Not on the board yet. His EB down vest under a low-gauge cardigan would try the first.
 - **Furry knits (alpaca, mohair, shaggy fleece) and embroidered chore jackets** (Ape to Gentleman). Not on the board yet. The cheap embroidered chore jackets found were logo or Y2K pieces.
 - **Tip:** eBay listing photos download straight into the workspace (`i.ebayimg.com/images/g/<id>/s-l500.jpg`), so build a contact sheet and look at every photo instead of zooming one at a time. Long eBay loops stall when the browser tab is hidden; run batches of about 12 with 3.5 s spacing in one call. Vinted item pages return 403 again, but catalog searches still find live items.
+
+### 2026-12-26 (closet update from Bort)
+
+- His overcoat is medium gray, not black. Every coat look was reworded. Gray changes the logic: it no longer matches black pieces, so build coat looks on gray with navy, burgundy, brown, cream or one bright middle layer, and use black underneath as contrast, not as a match.
+- New in his closet: Old Navy baggy workwear pants in brown and black (on top of the tan pair), and an Old Navy brown crew with cream zigzag bands. Added 7 closet looks with them. The black pants are a good dark base under the tan work jacket and the gray coat.

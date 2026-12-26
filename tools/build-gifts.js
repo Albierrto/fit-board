@@ -17,7 +17,7 @@ const SKIP = {
   henCream: 'he has a cream tee',
   uqDenim: 'he has a pale blue oxford and a denim jacket',
   onChinoGray: 'he has gray work pants',
-  onWorkCream: 'he has cream drawstring pants and the tan pair from the same line',
+  onWorkCream: 'he has cream drawstring pants and the tan, brown and black pairs from the same line',
   workerB: 'he has a black zip jacket and a black overcoat',
   barnBeige: 'he has a tan work jacket with a cord collar',
   carharttJ169: 'he has a tan work jacket in the same style',
