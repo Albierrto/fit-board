@@ -705,3 +705,5 @@ New store this run: Gap mainline is back (Fair Isle crew). Uniqlo sale colors li
 - His overcoat is medium gray, not black. `myCoatBlack` now draws gray, and all 20 coat looks were reworded (four renamed: Gray Coat + Cream Wool, Gray Coat + Light Blue, Gray Coat Over Floral, Gray Overcoat, All Black, Green Under the Gray Coat).
 - New in his closet: Old Navy baggy workwear pants in brown (`onWorkBrown`) and black (`onWorkBlack`), and an Old Navy brown crew with cream zigzag bands (`myZigzagKnit`).
 - Added 7 closet looks: Zigzag Knit + Cream, Zigzag Knit + Light Blue, Zigzag Under the Gray Coat, Work Jacket + Black Workwear, Brown Workwear + Navy Waffle, Denim Jacket + Brown Workwear, Gray Coat + Black Workwear.
+- His Uggs are black, not brown. `myUggs` now draws black, and 8 looks that needed a brown shoe moved to the Chelseas: Earthy Ripstop, Honey + Tan, Coat + Brown Sweater, Tonal Brown Cream Break, Check Sweater Sunday, Barn Jacket Saturday, Green + Brown Cords, Mint Fuzz + Brown.
+- Added the Build tab (his request): he taps pieces he owns and gets fits built around them. See CLAUDE.md.

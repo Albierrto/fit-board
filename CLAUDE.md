@@ -33,6 +33,9 @@ The whole site is one file, `index.html`. Edit it directly. There is no build st
   - Looks that share the newest stamp get a "Just added" chip. The Wear tab also shows a banner with a "See them" button that jumps straight to them.
 - **`const HUNT=[...]`**: saved secondhand searches shown under Ideas, Zany. Shape: `{name, what, range, url}`. Searches should be sorted cheapest first and filtered to his size where the site allows it.
 - **UI code** is below `/* ================= Fit Board UI`. You usually don't need to touch it.
+- **Build tab** (added Dec 26, Bort's request): he taps any pieces he owns and the rest of the fit gets filled in. It needs no upkeep: it reads `PR` for what he owns and learns pairings from every look on the board, so new closet pieces and looks feed it automatically. Two things to know:
+  - A custom `x-` pattern counts as loud unless it is listed in `QUIET_TEX` (plain textures) or `MILD_TEX` (small patterns). When he gets a new piece with a quiet pattern, add it there. Two loud pieces never go in one fit.
+  - Put a color word in every `mine:true` name (like "brown sweater"), because the short reason under each fit uses it. `tools/check.js` tests a fit for every piece he owns.
 - **Wear tab filters:** a Show row (What I own, New ideas, Everything) and an occasion row (Any, Everyday, Date night, Going out, Cozy, Zany). New ideas lists the fresh looks (added in the last 21 days) that still need a piece. The Show choice is remembered per device.
 
 ## Rules (from Bort)

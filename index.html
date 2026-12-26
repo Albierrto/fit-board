@@ -58,7 +58,7 @@ h2{font-family:"Instrument Serif", Georgia, serif; font-weight:400; font-size:30
 
 /* tabs: bottom bar on phones, top bar on big screens */
 nav.tabs{position:fixed; left:0; right:0; bottom:0; z-index:20; background:var(--surface); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom, 0px); padding-left:env(safe-area-inset-left, 0px); padding-right:env(safe-area-inset-right, 0px)}
-nav.tabs ul{list-style:none; margin:0 auto; padding:0; display:grid; grid-template-columns:repeat(4, 1fr); max-width:640px}
+nav.tabs ul{list-style:none; margin:0 auto; padding:0; display:grid; grid-template-columns:repeat(5, 1fr); max-width:640px}
 nav.tabs a{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; height:var(--nav-h); text-decoration:none; color:var(--muted); font-size:12.5px; font-weight:600}
 nav.tabs a svg{width:24px; height:24px}
 nav.tabs a[aria-current="page"]{color:var(--accent)}
@@ -75,6 +75,7 @@ nav.tabs a[aria-current="page"] svg{stroke-width:2.4}
 .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:12px 18px; border-radius:12px; border:2px solid var(--ink); background:var(--ink); color:var(--bg); font:600 16px/1.2 Inter, system-ui, sans-serif; text-decoration:none; cursor:pointer}
 .btn.primary{background:var(--accent); border-color:var(--accent); color:var(--accent-ink); width:100%; font-size:18px; min-height:56px}
 .btn.ghost{background:transparent; color:var(--ink)}
+.btn:disabled{opacity:.4; cursor:default}
 .btn.shop{width:100%; justify-content:space-between; background:var(--surface); color:var(--ink); border:2px solid var(--line); font-weight:600; font-size:15px; text-align:left}
 .btn.shop:hover{border-color:var(--accent)}
 .btn.shop .price{white-space:nowrap; color:var(--accent)}
@@ -127,6 +128,39 @@ nav.tabs a[aria-current="page"] svg{stroke-width:2.4}
 .pick-out{margin-top:14px}
 .count{font-weight:600}
 .empty{padding:22px; text-align:center; color:var(--muted); background:var(--surface); border:1px dashed var(--line); border-radius:14px}
+
+/* build a fit */
+.strip{display:flex; gap:8px; overflow-x:auto; padding:3px 3px 10px; margin:0 -3px 6px; scroll-snap-type:x proximity}
+.tile{flex:0 0 92px; scroll-snap-align:start; display:flex; flex-direction:column; padding:0; border:2px solid var(--line); border-radius:14px; overflow:hidden; background:var(--surface); color:var(--ink); font:600 12.5px/1.25 Inter, system-ui, sans-serif; text-align:center; cursor:pointer; position:relative}
+.tile .art{height:78px; padding:6px}
+.tile .art svg{height:100%; width:auto; max-height:none}
+.tile > span:last-child{margin:6px 5px 8px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.tile .none{height:78px; display:flex; align-items:center; justify-content:center; font-size:26px; color:var(--muted); background:var(--bg)}
+.tile[aria-pressed="true"]{border-color:var(--accent)}
+.tile[aria-pressed="true"]::after{content:"\2713"; position:absolute; top:5px; right:5px; width:22px; height:22px; border-radius:50%; background:var(--accent); color:var(--accent-ink); font-size:13px; font-weight:700; line-height:22px}
+.fit{background:var(--surface); border:2px solid var(--accent); border-radius:16px; overflow:hidden}
+.fit-top{display:grid; grid-template-columns:minmax(0,42fr) minmax(0,58fr)}
+.fit-top .art{padding:12px 6px}
+.fit-top .art svg{max-height:340px}
+.slots{display:flex; flex-direction:column}
+.slot{flex:1 1 auto; min-height:64px; display:flex; flex-direction:column; justify-content:center; gap:2px; padding:8px 12px; border:0; border-bottom:1px solid var(--line); background:transparent; color:var(--ink); font:600 14.5px/1.3 Inter, system-ui, sans-serif; text-align:left; cursor:pointer}
+.slot:last-child{border-bottom:0}
+.slot:focus-visible{outline-offset:-3px}
+.slot-h{display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--muted)}
+.slot-h b{color:var(--accent)}
+.slot[aria-pressed="true"]{background:var(--accent-soft)}
+.fit-body{padding:14px; border-top:1px solid var(--line); display:flex; flex-direction:column; gap:10px}
+.fit-body h3{margin:0; font-family:"Instrument Serif", Georgia, serif; font-weight:400; font-size:28px; line-height:1.1}
+.heads{margin:0; padding:10px 12px; border-radius:12px; background:var(--need-soft); color:var(--need); font-size:14.5px; font-weight:600}
+.fit-btns{display:grid; grid-template-columns:auto minmax(0,1fr); gap:8px}
+.fit-btns .btn.primary{font-size:16px; min-height:52px}
+.linkbtn{align-self:flex-start; min-height:44px; padding:0; border:0; background:none; color:var(--accent); font:600 15px Inter, system-ui, sans-serif; cursor:pointer}
+@media (min-width: 900px){
+  .builder{display:grid; grid-template-columns:minmax(0,1fr) 440px; gap:24px; align-items:start; margin-top:16px}
+  .strip{flex-wrap:wrap; overflow:visible}
+  .tile{flex-basis:112px}
+  .builder > .out{position:sticky; top:72px}
+}
 
 /* buy list */
 .buy{display:grid; grid-template-columns:96px minmax(0,1fr); gap:0; background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden}
@@ -292,6 +326,7 @@ footer p{margin:0 0 8px; max-width:70ch}
 <nav class="tabs" aria-label="Sections">
   <ul>
     <li><a href="#wear" data-tab="wear"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6a2 2 0 1 1 2-2"/><path d="M12 6v1.5L3 14h18l-9-6.5"/><path d="M4 14v2h16v-2"/></svg><span>Wear</span></a></li>
+    <li><a href="#build" data-tab="build"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4L3 7l2 4 2-1v10h10V10l2 1 2-4-5-3a4 4 0 0 1-8 0z"/><path d="M12 11.5v5M9.5 14h5"/></svg><span>Build</span></a></li>
     <li><a href="#buy" data-tab="buy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Buy next</span></a></li>
     <li><a href="#ideas" data-tab="ideas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span>Ideas</span></a></li>
     <li><a href="#closet" data-tab="closet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18"/><path d="M10 11v2M14 11v2"/></svg><span>My closet</span></a></li>
@@ -322,6 +357,20 @@ footer p{margin:0 0 8px; max-width:70ch}
       <li><b>One color family reads taller.</b> All blues, all browns, all black. No hard break at the waist.</li>
       <li><b>One loud thing per outfit.</b> A bright color or a wild print, never two.</li>
     </ul>
+  </section>
+
+  <!-- BUILD -->
+  <section data-view="build" aria-labelledby="viewTitle" hidden>
+    <div class="builder">
+      <div>
+        <div class="seg" role="group" aria-label="Type of piece" id="bCat"></div>
+        <div class="strip" role="group" aria-label="Pieces you own" id="bTiles"></div>
+      </div>
+      <div class="out">
+        <p class="sr" id="bSay" aria-live="polite"></p>
+        <div id="bOut"></div>
+      </div>
+    </div>
   </section>
 
   <!-- BUY -->
@@ -768,7 +817,7 @@ const PR={
   bassWine:{cat:'shoes',used:true,name:'Weejuns Wayfarer penny loafers, burgundy leather, US 11.5 D',brand:'G.H. Bass (secondhand)',store:'eBay',price:43.70,size:'US 11.5',fit:'classic penny loafer, good condition, price includes shipping',url:'https://www.ebay.com/itm/257885972286',checked:'Dec 25',draw:{s:'loafer',c:'#5a1a20',sole:'#2a1a12'}},
   brfChocCardi:{cat:'layer',name:'Herringbone knit polo cardigan, double chocolate',brand:'Banana Republic Factory',store:'Banana Republic Factory',price:44,was:110,fit:'regular, price with the extra 25% off at checkout ($55 before)',url:'https://bananarepublicfactory.gapfactory.com/browse/product.do?pid=1181070011',checked:'Dec 25',draw:{t:'cardigan',c:'#33241f',tex:'herring',collar:true,dot:'#1a1210'}},
   souffleBrown:{cat:'layer',name:'Souffle yarn relaxed cardigan, camel brown',brand:'Uniqlo',store:'Uniqlo',price:29.9,size:"XXL (women's size, same as men's XL)",fit:'relaxed, unisex',url:'https://www.uniqlo.com/us/en/products/E485340-000/00?colorDisplayCode=34',checked:'Dec 25',draw:{t:'cardigan',c:'#9a7148',tex:'x-fuzz',dot:'#3a2a1e'}},
-  myUggs:{cat:'shoes',mine:true,name:'Your brown Uggs',brand:'Already yours',price:0,draw:{s:'boot',c:'#9a6a3f',sole:'#d8c6a6'}},
+  myUggs:{cat:'shoes',mine:true,name:'Your black Uggs',brand:'Already yours',price:0,draw:{s:'boot',c:'#232224',sole:'#3a3735'}},
   uqLambGreen:{cat:'top',name:'Lambswool crew neck sweater, green',brand:'Uniqlo',store:'Uniqlo',price:39.90,fit:'relaxed, unisex',url:'https://www.uniqlo.com/us/en/products/E486071-000/00?colorDisplayCode=54',checked:'Dec 25',draw:{t:'crew',c:'#2f6b5c',rib:'#2a5f52'}},
   onPoloOchre:{cat:'top',name:'Long sleeve johnny collar polo sweater, ochre (Wetland Reed)',brand:'Old Navy',store:'Old Navy',price:27.99,was:39.99,fit:'regular',url:'https://oldnavy.gap.com/browse/product.do?pid=1184102012',checked:'Dec 25',draw:{t:'polo',c:'#a9853a',tex:'x-waffle',rib:'#a9853a'}},
   onCords90s:{cat:'bottom',name:'90s loose corduroy pants, coffee brown',brand:'Old Navy',store:'Old Navy',price:38.49,was:54.99,fit:'loose',url:'https://oldnavy.gap.com/browse/product.do?pid=905468002',checked:'Dec 25',draw:{fit:'loose',c:'#4a3324',tex:'cord'}},
@@ -841,7 +890,7 @@ const CLOSET_LOOKS=[
   {name:'Coat + Hoodie',layer:'myCoatBlack',top:'myHoodie',bottom:'myGrayWorkPants',shoes:'myWhite',tags:['closet','chill','cold'],why:'Hood out over the gray overcoat with gray work pants. Dressy coat over a hoodie is a classic high-low move, and gray on gray keeps it calm.'},
   {name:'Coat + Burgundy Zip',layer:'myCoatBlack',top:'myQZip',bottom:'uqWoolDark',shoes:'myWhite',tags:['closet','smart','cold'],why:'Gray overcoat over your burgundy quarter zip and navy wool pants. Burgundy and gray is a classic pair, and the collar is the one bit of color.'},
   {name:'Coat + Blue Oxford',layer:'myCoatBlack',top:'myOxfordBlue',bottom:'myKhakis',shoes:'myWhite',tags:['closet','smart','date'],why:'Gray overcoat over the pale blue oxford and khakis. Simple, classic, and dressy enough for anything.'},
-  {name:'Coat + Brown Sweater',layer:'myCoatBlack',top:'onBrownSweater',bottom:'myPantsCream',shoes:'myUggs',tags:['closet','date','cold'],why:'Gray overcoat over your brown sweater and cream wool pants, with Uggs. Gray, brown and cream is a soft, rich mix.'},
+  {name:'Coat + Brown Sweater',layer:'myCoatBlack',top:'onBrownSweater',bottom:'myPantsCream',shoes:'myChelsea',tags:['closet','date','cold'],why:'Gray overcoat over your brown sweater and cream wool pants, with the brown Chelseas. Gray, brown and cream is a soft, rich mix.'},
   {name:'Gray Overcoat, All Black',layer:'myCoatBlack',top:'myLSBlack',bottom:'myBlackPants',shoes:'myWhite',tags:['closet','going-out','cold'],why:'Gray overcoat over your black long sleeve and black pants. The coat frames one dark column, and white sneakers break it up.'},
   {name:'Coat + Honey',layer:'myCoatBlack',top:'onLSHoney',bottom:'uqWoolDark',shoes:'myWhite',tags:['closet','everyday','cold'],why:'Gray overcoat open over the honey long sleeve with navy pants. Warm honey looks great against cool gray.'},
   {name:'Black Long Sleeve + Work Jacket',layer:'myWorkJacket',top:'myLSBlack',bottom:'myPantsCream',shoes:'myWhite',tags:['closet','everyday','cool'],why:'Your new black long sleeve under the tan work jacket, with cream pants. Black, tan and cream is a sharp, simple mix.'},
@@ -866,7 +915,7 @@ const CLOSET_LOOKS=[
   {name:'Work Jacket + Hoodie',layer:'myWorkJacket',top:'myHoodie',bottom:'myGrayWorkPants',shoes:'myWhite',tags:['closet','chill','cold'],why:'Hood out over the tan work jacket with gray work pants. Classic workwear meets weekend.'},
   {name:'Work Jacket + Navy',layer:'myWorkJacket',top:'myWaffleNavy',bottom:'uqWoolDark',shoes:'myUggs',tags:['closet','cold','date'],why:'Tan jacket over navy waffle and navy pants. Tan and navy is about as good as color pairs get.'},
   {name:'Denim Jacket + Cream Pants',layer:'myDenimJacket',top:'myTeeBlack',bottom:'myPantsCream',shoes:'myWhite',tags:['closet','cool','date'],why:'Denim jacket and black tee over cream pants. Light pants with a denim jacket feels fresh, not like a jeans outfit.'},
-  {name:'Olive Henley + Navy',top:'myHenOlive',bottom:'uqWoolDark',shoes:'myUggs',tags:['closet','date','cold'],why:'Olive henley with the dark navy pants and Uggs. Simple, warm colors, looks like you thought about it.'},
+  {name:'Olive Henley + Navy',top:'myHenOlive',bottom:'uqWoolDark',shoes:'myUggs',tags:['closet','date','cold'],why:'Olive henley with the dark navy pants and black Uggs. Simple, quiet colors, looks like you thought about it.'},
   {name:'Brown Sweater + Slate',top:'onBrownSweater',bottom:'mySlateChinos',shoes:'myUggs',tags:['closet','date','cold'],why:'Your brown sweater with slate blue chinos. Brown and blue again, the pairing that never misses.'},
   {name:'Honey + Gray Work Pants',top:'onLSHoney',bottom:'myGrayWorkPants',shoes:'myWhite',tags:['closet','everyday'],why:'Honey long sleeve with gray work pants. Warm top, cool bottom, very easy.'},
   {name:'Cream Flannel + Olive',layer:'myFlannelCream',top:'myTeeBlack',bottom:'aimOlive',shoes:'myWhite',tags:['closet','chill'],why:'Cream flannel open over a black tee with your olive ripstop pants. Light, dark, earthy.'},
@@ -877,7 +926,7 @@ const CLOSET_LOOKS=[
   {name:'Honey + Navy',top:'onLSHoney',bottom:'uqWoolDark',shoes:'myWhite',tags:['closet','everyday','date'],why:'Honey and navy pop off each other. Wool pants make a long sleeve tee look intentional.'},
   {name:'All Blue',top:'onLSBlue',bottom:'uqWoolDark',shoes:'myWhite',tags:['closet','everyday'],why:'Dusty blue top, dark blue pants. One color family in two shades reads tall and clean.'},
   {name:'Sweater + Light Blue',top:'onBrownSweater',bottom:'uqWoolLight',shoes:'myUggs',tags:['closet','date','cold'],why:'The brown and light blue combo again, cozier. Light wool pants with a sweater looks expensive.'},
-  {name:'Earthy Ripstop',top:'onBrownShirt',bottom:'aimOlive',shoes:'myUggs',tags:['closet','chill'],why:'Brown, olive, brown Uggs. Full earth tones, comfy, zero effort.'},
+  {name:'Earthy Ripstop',top:'onBrownShirt',bottom:'aimOlive',shoes:'myChelsea',tags:['closet','chill'],why:'Brown, olive, brown boots. Full earth tones, comfy, zero effort.'},
   {name:'Honey + Olive',top:'onLSHoney',bottom:'aimOlive',shoes:'myWhite',tags:['closet','chill','everyday'],why:'Honey yellow and olive green are a classic pair. Easy weekend fit.'},
   {name:'Sweater + Black Jeans',top:'onBrownSweater',bottom:'myBlackJeans',shoes:'myWhite',tags:['closet','everyday'],why:'Your black jeans finally get a job. The brown sweater keeps it warm instead of all dark.'},
   {name:'Black Jacket + Sky Blue',layer:'myColumbia',top:'onBrownShirt',bottom:'uqWoolLight',shoes:'myWhite',tags:['closet','going-out','cold'],why:'Your black Columbia jacket worn open over the brown and light blue combo. Black on the outside sharpens the softer colors underneath.'}
@@ -936,9 +985,9 @@ const NEW_LOOKS=[
   {name:'Teal Board Shirt Open',added:'2026-12-02T01:03',layer:'pendTeal',top:'myTeeCream',bottom:'onWorkTan',shoes:'myWhite',tags:['cool','everyday','chill'],why:'A real Pendleton wool board shirt in a deep solid teal with the loop collar, worn open over your cream tee with the tan workwear pants. It is the original 60s surf shirt, made in heavy virgin wool, so it hangs like a light jacket. 26.5 in. pit to pit. $64.49 shipped.'},
   {name:'Camel EG Fleece + Navy',added:'2026-12-02T01:03',top:'egFleeceTan',bottom:'uqWoolDark',shoes:'myWhite',tags:['zany','cool','chill','cold'],why:'A shaggy camel fleece pullover from the Engineered Garments x Uniqlo collab, with the zip chest pocket, over your navy wool pants. Camel and navy is classic, and the fuzzy fleece next to smooth wool is a good texture clash. $43.29 shipped, and the seller takes returns.'},
   {name:'Green Under the Gray Coat',added:'2026-11-28T00:59',layer:'myCoatBlack',top:'uqLambGreen',bottom:'myPantsCream',shoes:'myWhite',tags:['cool','date','cold'],why:'A deep green lambswool crew under your gray overcoat, with the cream wool pants. One strong color in the middle layer, framed by gray and off-white, is a trick straight out of MR PORTER. $39.90.'},
-  {name:'Green + Brown Cords',added:'2026-11-28T00:59',top:'uqLambGreen',bottom:'onCords90s',shoes:'myUggs',tags:['everyday','cold','chill'],why:'The same green sweater with loose coffee brown cords and Uggs. Green and brown is an old-school pairing that never misses. Both pieces together come to about $78.'},
+  {name:'Green + Brown Cords',added:'2026-11-28T00:59',top:'uqLambGreen',bottom:'onCords90s',shoes:'myChelsea',tags:['everyday','cold','chill'],why:'The same green sweater with loose coffee brown cords and Chelseas. Green and brown is an old-school pairing that never misses. Both pieces together come to about $78.'},
   {name:'Ochre Knit Polo + Navy Wool',added:'2026-11-28T00:59',top:'onPoloOchre',bottom:'uqWoolDark',shoes:'myWhite',tags:['smart','date','deal'],why:'A knit polo with an open collar in a warm ochre, over your navy wide wool pants. A knit polo reads dressier than a crewneck without trying, and ochre with navy is a classic. $27.99.'},
-  {name:'Tonal Brown, Cream Break',added:'2026-11-28T00:59',layer:'myWorkJacket',top:'myTeeCream',bottom:'onCords90s',shoes:'myUggs',tags:['everyday','cold','deal'],why:'Your tan work jacket, a cream tee and coffee brown cords. All browns, with the cream tee breaking them up in the middle so it doesn\'t turn into one big blob. $38.49 for the cords.'},
+  {name:'Tonal Brown, Cream Break',added:'2026-11-28T00:59',layer:'myWorkJacket',top:'myTeeCream',bottom:'onCords90s',shoes:'myChelsea',tags:['everyday','cold','deal'],why:'Your tan work jacket, a cream tee and coffee brown cords and brown Chelseas. All browns, with the cream tee breaking them up in the middle so it doesn\'t turn into one big blob. $38.49 for the cords.'},
   {name:'Walnut Vest + Oxford',added:'2026-11-28T00:59',layer:'onVestWalnut',top:'myOxfordBlue',bottom:'uqWoolDark',shoes:'myWhite',tags:['smart','date'],why:'A brown striped sweater vest over your pale blue oxford, with the navy wool pants. Brown and light blue is one of the easiest good pairings there is, and the vest looks put together.'},
   {name:'Cord Sport Coat + Tee',added:'2026-11-28T00:59',layer:'jcrewCordCoat',top:'myTeeWhite',bottom:'uqWoolDark',shoes:'myWhite',tags:['smart','date','deal'],why:'A vintage J.Crew tan corduroy sport coat over a plain white tee with navy wool pants. A soft cord blazer with a tee is the easy way into tailoring, and $30 shipped is a steal.'},
   {name:'Cord Coat + Ochre Polo',added:'2026-11-28T00:59',layer:'jcrewCordCoat',top:'onPoloOchre',bottom:'uqWoolDark',shoes:'myUggs',tags:['smart','date','cold'],why:'Put the two new finds together: tan cord sport coat over the ochre knit polo, with navy wool pants. Warm tan and ochre on top, navy below. About $58 for both.'},
@@ -984,13 +1033,13 @@ const NEW_LOOKS=[
   {name:'Charcoal + Melon',added:'2026-11-19T14:40',top:'brMelon',bottom:'uqWoolLight',shoes:'myWhite',tags:['zany','date','everyday'],why:'A fuzzy charcoal 90s mohair sweater with melon stripes at the neck and cuffs, with your light blue wool pants. Gray and light blue is calm, and the melon is the pop.'},
   {name:'Red Cord Jacket',added:'2026-11-19T13:50',layer:'redCord',top:'onBrownShirt',bottom:'uqWoolDark',shoes:'myWhite',tags:['cool','deal','going-out','cold'],why:'A bright red corduroy shirt jacket with a quilted lining, worn open over your brown shirt with dark blue wool pants. The red is the one loud thing, and brown and navy calm it right down. About $26.'},
   {name:'Rust V-Neck Over Blue',added:'2026-11-19T06:00',top:'jwaRust',bottom:'uqWoolDark',shoes:'myWhite',tags:['cool','deal','everyday','date'],why:'Rust lambswool V-neck pulled over your dusty blue long sleeve so a little blue shows at the neck, with your dark blue wool pants. Rust and blue sit opposite each other on the color wheel, which is why it pops without being loud.'},
-  {name:'Mint Fuzz + Brown',added:'2026-11-19T06:00',layer:'souffleMint',top:'onBrownShirt',bottom:'onWorkTan',shoes:'myUggs',tags:['zany','chill','everyday'],why:'A fuzzy pale green cardigan over your brown shirt with tan pants and Uggs. Seafoam with brown is a very 70s pairing, soft and a little odd in the best way.'},
+  {name:'Mint Fuzz + Brown',added:'2026-11-19T06:00',layer:'souffleMint',top:'onBrownShirt',bottom:'onWorkTan',shoes:'myChelsea',tags:['zany','chill','everyday'],why:'A fuzzy pale green cardigan over your brown shirt with tan pants and Chelseas. Seafoam with brown is a very 70s pairing, soft and a little odd in the best way.'},
   {name:'Argyle Polo Night',added:'2026-11-19T06:00',top:'argylePolo',bottom:'uqWoolLight',shoes:'bassBlack',tags:['zany','going-out','date','smart'],why:'Knit polos are everywhere this fall. This one is a vintage Italian argyle in black, burgundy and teal for about $21. Black up top and light blue wool below is a sharp contrast, and chunky loafers finish it. About $70 with the loafers.'},
   {name:'Marni Stripes + Navy Wool',added:'2026-11-19',layer:'marniStripe',top:'onBrownShirt',bottom:'uqWoolDark',shoes:'myWhite',tags:['zany','everyday','date'],why:'A real Marni stripe cardigan, worn open over your brown shirt with your dark blue wool pants. The stripes are loud, so everything else stays calm.'},
   {name:'3D Knit + Olive',added:'2026-11-19',top:'knit3d',bottom:'aimOlive',shoes:'myUggs',tags:['zany','chill','cold'],why:'A chunky 90s 3D-knit pullover in black, cream and tan with your olive ripstop pants and Uggs. Grandpa sweater energy, and it is $26.'},
   {name:'Damask Under Black',added:'2026-11-19',layer:'myColumbia',top:'damaskShirt',bottom:'myBlackPants',shoes:'myWhite',tags:['zany','going-out','date'],why:'A busy vintage damask print shirt under your black Columbia jacket with black pants. The black frames the print so it looks intentional.'},
   {name:'Kenzo Flowers + Navy',added:'2026-11-19',top:'kenzoShirt',bottom:'uqWoolDark',shoes:'myWhite',tags:['zany','date'],why:'A real vintage Kenzo flower shirt on a dark base with your dark blue wool pants. The priciest one here, but it is actual designer.'},
-  {name:'Honey + Tan',top:'onLSHoney',bottom:'onWorkTan',shoes:'myUggs',tags:['deal','chill','everyday'],why:'All warm tones: honey, tan, brown Uggs. Tonal like this reads put-together even though it is just a tee and pants.'},
+  {name:'Honey + Tan',top:'onLSHoney',bottom:'onWorkTan',shoes:'myChelsea',tags:['deal','chill','everyday'],why:'All warm tones: honey, tan, brown Chelseas. Tonal like this reads put-together even though it is just a tee and pants.'},
   {name:'Blue + Black',top:'onLSBlue',bottom:'myBlackPants',shoes:'myWhite',tags:['deal','everyday'],why:'Dusty blue up top, black below, white sneakers. The simplest fit you own, and dark pants with a lighter top is an easy win.'},
   {name:'Black Jacket Over Honey',layer:'myColumbia',top:'onLSHoney',bottom:'myBlackPants',shoes:'myWhite',tags:['closet','going-out','cold'],why:'Your black jacket turns the honey long sleeve into a going-out fit. Wear it open so the honey shows down the middle.'},
   {name:'Cardigan + Blue',layer:'souffleBrown',top:'onLSBlue',bottom:'onWorkTan',shoes:'myUggs',tags:['deal','date','cold'],why:'Fuzzy brown cardigan open over dusty blue with your tan pants and Uggs. Brown and blue again, and the fuzzy yarn makes a long sleeve tee look cozy instead of plain.'},
@@ -1004,7 +1053,7 @@ const NEW_LOOKS=[
   {name:'Abstract Rayon',layer:'myColumbia',top:'vintageRayon',bottom:'myBlackPants',shoes:'myWhite',tags:['zany','going-out','date'],why:'A 90s abstract print rayon shirt under your plain black jacket. Rayon drapes, so it flatters more than stiff cotton.'},
   {name:'Grandpa Argyle',layer:'argyleCardi',top:'myTeeWhite',bottom:'onWorkTan',shoes:'myUggs',tags:['cool','everyday','chill'],why:'Argyle cardigan is grandpa core, the good kind. Open over a white tee with your tan pants, peak cozy.'},
   {name:'Check Harrington',layer:'checkHarr',top:'myTeeWhite',bottom:'myBlackPants',shoes:'myWhite',tags:['cool','everyday'],why:'A boxy gray check harrington is a cool-guy classic, and the boxy cut gives you room through the middle.'},
-  {name:'Check Sweater Sunday',top:'checkSweater',bottom:'tailBrown',shoes:'myUggs',tags:['cool','chill'],why:'Blue and brown check, oversized with dropped shoulders. Brown pants and Uggs make it a full cozy fit.'}
+  {name:'Check Sweater Sunday',top:'checkSweater',bottom:'tailBrown',shoes:'myChelsea',tags:['cool','chill'],why:'Blue and brown check, oversized with dropped shoulders. Brown pants and brown boots keep it one warm family.'}
 ];
 const LOOKS_BASE=[
   {name:'Bronson Off Duty',top:'myBoxyBlack',bottom:'onWorkTan',shoes:'myUggs',tags:['everyday','chill'],why:'Heavy black tee up top, lighter textured pants below. Dark on top is the easiest slimming trick there is. Uggs keep it cozy.',ref:'bronson'},
@@ -1012,7 +1061,7 @@ const LOOKS_BASE=[
   {name:'Leather Night',layer:'leatherB',top:'henBlack',bottom:'myBlackPants',shoes:'bassBlack',tags:['going-out','date','cold'],why:'Keep the jacket open. Black on black plus the jacket shoulders gives you structure without squeezing.'},
   {name:'Cardigan Club',layer:'souffleBrown',top:'myTeeWhite',bottom:'tailBrown',shoes:'myWhite',tags:['date','everyday'],why:'A fuzzy camel cardigan open over a white tee, with dark brown pants. Two browns, and the white tee and white sneakers bookend them.',ref:'mescal'},
   {name:'Black Jacket, Unzipped',layer:'myColumbia',top:'henCream',bottom:'herringGray',shoes:'myWhite',tags:['going-out','date','cold'],why:'Unzipped is the whole move. Zipped, a jacket bunches at the waist. Open, it frames you.'},
-  {name:'Barn Jacket Saturday',layer:'barnBeige',top:'myFlannelCream',bottom:'tailBrown',shoes:'myUggs',tags:['everyday','cold'],why:'Your cream plaid flannel buttoned up under a beige barn jacket, with brown pants. Cream, beige and brown is a soft, rich mix. Leave the jacket open.'},
+  {name:'Barn Jacket Saturday',layer:'barnBeige',top:'myFlannelCream',bottom:'tailBrown',shoes:'myChelsea',tags:['everyday','cold'],why:'Your cream plaid flannel buttoned up under a beige barn jacket, with brown pants and the Chelseas. Cream, beige and brown is a soft, rich mix. Leave the jacket open.'},
   {name:'Beige Jacket Date',layer:'barnBeige',top:'merinoHenBlack',bottom:'myBlackPants',shoes:'bassBlack',tags:['date','going-out','cold'],why:'Light beige jacket over a black knit and black pants. The contrast sits up by your face, and everything below stays dark and long.'},
   {name:'Knit + Herringbone',top:'merinoHenBlack',bottom:'herringGray',shoes:'bassBlack',tags:['smart','date'],why:'Merino drapes instead of clinging. Simple, grown, looks like you tried exactly enough.'},
   {name:'Cardigan + Oxford',layer:'souffleBrown',top:'oxfordB',bottom:'herringGray',shoes:'bassBlack',tags:['smart','date'],why:'Professor energy in a good way. A fuzzy camel cardigan over a black oxford with gray herringbone pants and black loafers. Let the shirt collar sit out over the cardigan.'},
@@ -1176,6 +1225,163 @@ $('#pickBtn').addEventListener('click',()=>{
   $('#pickBtn').textContent=src==='own'?'Pick another one':'Pick another idea';
 });
 
+/* ================= BUILD A FIT ================= */
+/* Pick any pieces you own and the rest gets filled in. Pairings are scored from the styled looks on this board
+   (which pieces and color families show up together), plus a few house rules: one loud piece, no double denim. */
+const SLOTS=[['top','Top','Tops'],['layer','Layer','Layers'],['bottom','Pants','Pants'],['shoes','Shoes','Shoes']];
+/* x- textures count as loud unless they are listed here */
+const QUIET_TEX=new Set(['x-waffle','x-ripstop','x-cable','x-fuzz','x-suede','x-puffbar','x-quilt','x-pleat','x-donegal','x-shadowgray','x-shadowplaid']);
+const MILD_TEX=new Set(['x-creamplaid','x-onzigzag','x-pin','x-hounds','x-jhound','x-onhound','x-bstripe','x-navystripe','x-ebpuff','x-gapfair']);
+function hsl(h){const [r,g,b]=rgb(h).map(v=>v/255),mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn,l=(mx+mn)/2;
+  if(!d)return [0,0,l];
+  const s=d/(1-Math.abs(2*l-1)),H=mx===r?((g-b)/d+6)%6:mx===g?(b-r)/d+2:(r-g)/d+4;return [H*60,s,l];}
+function famOf(c){
+  const [h,s,l]=hsl(c);
+  if(l<.28&&s<.13) return 'black';
+  if(s<.06) return l>.82?'cream':'gray';
+  if(h>=150&&h<196&&l>.6) return 'mint';
+  if(h>=196&&h<270) return l<.32?'navy':l>.65?'light blue':'blue';
+  if(l>.82) return 'cream';
+  if(h>=335||h<5) return 'burgundy';
+  if(h<30&&s>.55&&l>.4) return 'orange';
+  if(h>=30&&h<56&&s>.5&&l>.4) return 'honey';
+  if(h<56) return l<.4?'brown':'tan';
+  if(h<196) return 'green';
+  return 'purple';
+}
+const FAM={},LOUD={};
+Object.keys(PR).forEach(k=>{const d=PR[k].draw,x=d.tex&&d.tex.startsWith('x-')?d.tex:'';FAM[k]=famOf(d.c);
+  LOUD[k]=x&&!QUIET_TEX.has(x)?(MILD_TEX.has(x)?1:2):FAM[k]==='orange'?2:0;});
+/* how often pieces, and color families, are styled together on the board */
+const PAIRS=[['top','bottom',3],['layer','top',2],['layer','bottom',2],['bottom','shoes',1.5],['top','shoes',.5],['layer','shoes',.5]];
+const SEEN={},STYLED={};
+const fitKey=f=>[f.layer||'',f.top,f.bottom,f.shoes].join('|');
+LOOKS.forEach(l=>{STYLED[fitKey(l)]=l;
+  PAIRS.forEach(([a,b])=>{if(!l[a]||!l[b])return;
+    const pk=l[a]+'|'+l[b],fk=a+b+FAM[l[a]]+'|'+FAM[l[b]];SEEN[pk]=(SEEN[pk]||0)+1;SEEN[fk]=(SEEN[fk]||0)+1;});});
+const isJeans=k=>!!(PR[k]&&PR[k].jeans);
+const isDenimTop=k=>/denim/i.test(PR[k].name);
+const THIN=['tee','ls','henley'];
+function fitScore(f){
+  let sum=0,w=0;
+  for(const [a,b,wt] of PAIRS){if(!f[a]||!f[b])continue;
+    sum+=wt*(Math.log(1+(SEEN[f[a]+'|'+f[b]]||0))+.7*Math.log(1+(SEEN[a+b+FAM[f[a]]+'|'+FAM[f[b]]]||0)));w+=wt;}
+  let s=sum/w;
+  const t=PR[f.top].draw.t, lt=f.layer?PR[f.layer].draw.t:'';
+  if(STYLED[fitKey(f)]) s+=1.5;
+  else{
+    const lv=[f.layer,f.top,f.bottom].filter(Boolean).map(k=>LOUD[k]).sort((a,b)=>b-a);
+    if(lv[0]===2&&lv[1]===2) s-=10; else if(lv[1]) s-=1.5;
+    if(lt==='shirt'&&!THIN.includes(t)) s-=6;                                 /* open shirts go over tees and thin long sleeves */
+    if((lt==='cardigan'||lt==='vest')&&(t==='hoodie'||t==='qzip')) s-=6;
+    if(f.layer&&isDenimTop(f.layer)&&isJeans(f.bottom)) s-=6;
+  }
+  if(isJeans(f.bottom)) s-=.6;
+  const m=new Date().getMonth();
+  if((m>=10||m<=2)&&t==='tee'&&!f.layer) s-=.8;                               /* cold months: a bare tee wants a layer */
+  if(m>=5&&m<=7&&f.layer&&PR[f.layer].cat==='outer') s-=.8;
+  return s;
+}
+const slotPieces=s=>Object.keys(PR).filter(k=>owns(k)&&(s==='layer'?(PR[k].cat==='layer'||PR[k].cat==='outer'||PR[k].layerOk):PR[k].cat===s));
+/* picks: {top,layer,bottom,shoes}, each a piece key, or layer:'none' for no layer. Returns up to 12 fits, best first. */
+function buildFits(picks){
+  const opt=s=>picks[s]==='none'?['']:picks[s]?[picks[s]]:s==='layer'?['',...slotPieces(s)]:slotPieces(s);
+  const T=opt('top'),Y=opt('layer'),B=opt('bottom'),S=opt('shoes'),all=[];
+  for(const top of T)for(const layer of Y){if(layer===top)continue;for(const bottom of B)for(const shoes of S){
+    const f={layer,top,bottom,shoes};f.s=fitScore(f);all.push(f);}}
+  all.sort((a,b)=>b.s-a.s);
+  if(!all.length)return [];
+  /* drop rule breakers, unless the picks themselves leave nothing else */
+  const ok=all.filter(f=>f.s>-2), good=(ok.length?ok:all.slice(0,6)).filter((f,i,l)=>f.s>=l[0].s-2||i<80).slice(0,600), used={}, out=[];
+  /* spread the results out, so each new fit really changes something */
+  const look=(s,f)=>s==='top'?FAM[f.top]+PR[f.top].draw.t:s==='bottom'?FAM[f.bottom]:f[s];
+  const body=f=>[f.layer,FAM[f.top]+PR[f.top].draw.t,FAM[f.bottom]].join('|'), shown=new Set(), bodyOpen=['top','layer','bottom'].some(s=>!picks[s]);
+  while(good.length&&out.length<12){
+    let bi=-1,bv=-1e9;
+    good.forEach((f,i)=>{if(bodyOpen&&shown.has(body(f)))return;
+      const v=f.s-SLOTS.reduce((n,[s])=>n+(picks[s]?0:(used[s+look(s,f)]||0)*(s==='shoes'?.15:.5)),0);if(v>bv){bv=v;bi=i;}});
+    if(bi<0)break;
+    const f=good.splice(bi,1)[0];
+    SLOTS.forEach(([s])=>{const u=s+look(s,f);used[u]=(used[u]||0)+1;});
+    shown.add(body(f));out.push(f);
+  }
+  return out;
+}
+/* plain words for why a built fit works */
+const COLOR_WORD=/\b(light blue|pale blue|dark blue|slate blue|navy|blue|olive|sage|dark green|forest green|green|mint|burgundy|wine|honey|mustard|rust|orange|charcoal|heather gray|gray|black|dark brown|brown|camel|khaki|tan|stone|taupe|cream|white|denim|plum|purple|red)\b/i;
+const plainName=k=>PR[k].name.replace(/^Your /,'').replace(/\s*\(.*\)\s*$/,'');
+const colorWord=k=>{const m=plainName(k).match(COLOR_WORD);return m?m[0].toLowerCase():FAM[k];};
+const PAIR_WHY={
+  'brown|light blue':'is a pair that never misses','brown|cream':'is warm and soft','brown|navy':'looks rich and quiet','black|brown':'is a rich mix as long as it stays simple',
+  'brown|gray':'is soft and grown up','cream|navy':'is about as clean as it gets','navy|tan':'is a classic','honey|navy':'works because warm and cool make each other pop',
+  'black|honey':'lets the honey glow','cream|honey':'is all warmth','black|cream':'is sharp and simple','black|tan':'is an easy contrast','cream|tan':'is light and clean',
+  'burgundy|gray':'is a grown up pair','burgundy|navy':'is deep and dressy','burgundy|cream':'lets the burgundy do the talking','burgundy|tan':'is a warm fall mix',
+  'cream|green':'keeps the green fresh','green|tan':'is earthy and easy','brown|green':'is earthy and easy','green|navy':'is quiet and outdoorsy','black|green':'keeps the green low key',
+  'cream|light blue':'is soft and bright','light blue|navy':'is all blues, which always reads clean','light blue|tan':'is an old Ivy combo','blue|tan':'is an old Ivy combo','blue|cream':'is soft and easy',
+  'gray|navy':'is hard to mess up','gray|light blue':'is cool and calm','cream|gray':'is soft and easy','black|gray':'is simple and sharp','cream|mint':'is fresh and light','gray|mint':'keeps the mint calm','mint|navy':'is crisp','brown|mint':'is a sleeper pair'
+};
+function fitWhy(f){
+  const a=FAM[f.top],b=FAM[f.bottom],ca=colorWord(f.top),cb=colorWord(f.bottom),out=[];
+  const hit=PAIR_WHY[[a,b].sort().join('|')], gap=lum(PR[f.top].draw.c)-lum(PR[f.bottom].draw.c);
+  if(a===b) out.push(ca===cb?`${cap(ca)} top and bottom, so it all reads as one piece.`:`${cap(ca)} and ${cb} are one color family, so it all reads as one piece.`);
+  else if(hit) out.push(`${cap(ca)} with ${cb} ${hit}.`);
+  else out.push(gap>.25?`Light up top and darker below keeps the ${ca} easy to wear.`:gap<-.25?`Darker up top and light below, so the ${ca} stands out.`:`${cap(ca)} and ${cb} are about the same depth, so neither one takes over.`);
+  const loud=[f.layer,f.top].filter(k=>k&&LOUD[k]===2);
+  if(loud.length===1&&![f.layer,f.top,f.bottom].some(k=>k&&LOUD[k]===1)) out.push(`The ${plainName(loud[0]).split(',')[0].replace(/^vintage \S+ \S+ /,'')} is the one loud piece, so everything else stays plain.`);
+  else if(f.layer) out.push(`Wear the ${plainName(f.layer).split(/,| with /)[0]} open so the ${ca} shows down the middle.`);
+  return out.join(' ');
+}
+function headsUp(p){
+  const loud=['layer','top','bottom'].map(s=>p[s]).filter(k=>k&&k!=='none'&&LOUD[k]===2);
+  if(loud.length>1) return `Heads up: you picked two loud pieces. Swapping one for something plain is the safer move.`;
+  if(p.layer&&p.layer!=='none'&&isDenimTop(p.layer)&&p.bottom&&isJeans(p.bottom)) return `Heads up: that is double denim. Chinos or the wool pants would sit better with the jacket.`;
+  if(p.layer&&p.layer!=='none'&&p.top&&PR[p.layer].draw.t==='shirt'&&!THIN.includes(PR[p.top].draw.t)) return `Heads up: an open shirt over that top can get bulky. A tee or thin long sleeve works better under it.`;
+  return '';
+}
+let bPick={},bCat='top',bFits=[],bAt=0;
+const bPicked=()=>SLOTS.some(([s])=>bPick[s]);
+function renderBuildPicker(){
+  $('#bCat').innerHTML=SLOTS.map(([s,,v])=>`<button type="button" data-c="${s}" aria-pressed="${s===bCat}">${v}${bPick[s]?' ✓<span class="sr"> picked</span>':''}</button>`).join('');
+  const none=bCat==='layer'?`<button type="button" class="tile" data-k="none" aria-pressed="${bPick.layer==='none'}"><span class="none" aria-hidden="true">✕</span><span>No layer</span></button>`:'';
+  $('#bTiles').innerHTML=none+slotPieces(bCat).map(k=>`<button type="button" class="tile" data-k="${k}" aria-pressed="${bPick[bCat]===k}"><span class="art">${pieceSVG(PR[k])}</span><span>${shortName(k).split(',')[0]}${bCat==='layer'&&PR[k].cat==='top'?', worn open':''}</span></button>`).join('');
+}
+function renderBuildFit(){
+  const f=bFits[bAt];
+  if(!f){$('#bSay').textContent='';$('#bOut').innerHTML=`<div class="empty">Tap a piece to start. Pick one thing or a few, and the rest gets filled in from your closet.</div>`;return;}
+  const look=STYLED[fitKey(f)], full=SLOTS.every(([s])=>bPick[s]), h=headsUp(bPick);
+  const slots=SLOTS.map(([s,label])=>{const k=f[s],on=!!bPick[s];
+    return `<button type="button" class="slot" data-s="${s}" aria-pressed="${on}"><span class="slot-h"><span>${label}</span><b>${on?'✓ Keeping':'Keep'}</b></span>${k?shortName(k):'No layer'}</button>`;}).join('');
+  $('#bOut').innerHTML=`<article class="fit">
+    <div class="fit-top"><div class="art">${outfitSVG(f,'Outfit: '+[f.layer,f.top,f.bottom,f.shoes].filter(Boolean).map(shortName).join(', '))}</div><div class="slots">${slots}</div></div>
+    <div class="fit-body">
+      ${full?'':`<div class="fit-btns"><button type="button" class="btn ghost" id="bBack"${bAt?'':' disabled'}>Back</button><button type="button" class="btn primary" id="bNext"${bFits.length>1?'':' disabled'}>${bAt===bFits.length-1&&bFits.length>1?'Start again':'Show me another'}</button></div>`}
+      <h3>${look?look.name:full?'Your fit':`Fit ${bAt+1} of ${bFits.length}`}</h3>
+      ${h?`<p class="heads">${h}</p>`:''}
+      <p class="why">${look?look.why:fitWhy(f)}</p>
+      <button type="button" class="linkbtn" id="bClear">Clear my picks</button>
+    </div>
+  </article>`;
+  $('#bSay').textContent=`Fit ${bAt+1} of ${bFits.length}: ${[f.layer,f.top,f.bottom,f.shoes].filter(Boolean).map(shortName).join(', ')}`;
+}
+function rebuild(){bFits=bPicked()?buildFits(bPick):[];bAt=0;renderBuildFit();}
+function renderBuild(){SLOTS.forEach(([s])=>{if(bPick[s]&&bPick[s]!=='none'&&!owns(bPick[s]))delete bPick[s];});renderBuildPicker();rebuild();}
+$('#bCat').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;bCat=b.dataset.c;renderBuildPicker();$('#bTiles').scrollLeft=0;$(`#bCat [data-c="${bCat}"]`).focus({preventScroll:true});});
+$('#bTiles').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,x=$('#bTiles').scrollLeft;
+  if(bPick[bCat]===k)delete bPick[bCat];else{bPick[bCat]=k;if(bCat==='top'&&bPick.layer===k)delete bPick.layer;if(bCat==='layer'&&bPick.top===k)delete bPick.top;}
+  renderBuildPicker();$('#bTiles').scrollLeft=x;$(`#bTiles [data-k="${k}"]`).focus({preventScroll:true});rebuild();});
+$('#bOut').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.s){const s=b.dataset.s,f=bFits[bAt];
+    if(bPick[s])delete bPick[s];else bPick[s]=f[s]||'none';
+    renderBuildPicker();
+    if(!bPicked()){rebuild();return;}
+    /* keep showing the same fit, then line up fresh options behind it */
+    bFits=[f,...buildFits(bPick).filter(x=>fitKey(x)!==fitKey(f))].slice(0,12);bAt=0;renderBuildFit();
+    $(`#bOut [data-s="${s}"]`).focus({preventScroll:true});return;}
+  if(b.id==='bNext'){bAt=(bAt+1)%bFits.length;renderBuildFit();$('#bNext').focus({preventScroll:true});}
+  if(b.id==='bBack'&&bAt){bAt--;renderBuildFit();(bAt?$('#bBack'):$('#bNext')).focus({preventScroll:true});}
+  if(b.id==='bClear'){bPick={};renderBuild();$('#bTiles button').focus({preventScroll:true});}
+});
+
 /* ================= BUY NEXT ================= */
 function renderBuy(){
   const cand={};
@@ -1251,6 +1457,7 @@ let dirty=false;
 /* ================= ROUTING ================= */
 const VIEWS={
   wear:['What to wear','Outfits you can put on today, or switch to New ideas to see what to get next.'],
+  build:['Build a fit','Tap what you feel like wearing and get a fit built around it, all from your closet.'],
   buy:['What to buy next','The few pieces that add the most new outfits.'],
   ideas:['Outfit ideas','Looks to work toward. Each one shows exactly what you would need.'],
   closet:['My closet','Everything the board knows you own.']
@@ -1262,6 +1469,7 @@ function show(){
   $('#viewTitle').textContent=VIEWS[v][0]; $('#viewLede').textContent=VIEWS[v][1];
   document.title=`${VIEWS[v][0]} · Fit Board`;
   if(v==='wear'){renderSrc();renderOcc();renderWear(); if(dirty){$('#pickOut').innerHTML='';}}
+  if(v==='build') renderBuild();
   if(v==='buy') renderBuy();
   if(v==='ideas'){renderIdeaSeg();renderIdeas();}
   if(v==='closet') renderCloset();

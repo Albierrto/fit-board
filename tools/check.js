@@ -52,14 +52,42 @@ for (const w of ['bigger', 'fuller', 'chubby', '200 lb', "5'10", 'overweight', '
   });
   problems.push(...data.issues);
 
-  for (const v of ['wear', 'buy', 'ideas', 'closet']) {
+  for (const v of ['wear', 'build', 'buy', 'ideas', 'closet']) {
     await p.goto(url + '#' + v); await p.waitForTimeout(400);
     if (v === 'ideas') {
       for (const g of ['new', 'zany', 'cool']) {
         const btn = p.locator(`#ideaSeg button[data-i="${g}"]`);
         if (await btn.count()) { await btn.click(); await p.waitForTimeout(250); await p.screenshot({ path: `${shots}/phone_ideas_${g}.png`, fullPage: true }); }
       }
-    } else await p.screenshot({ path: `${shots}/phone_${v}.png` });
+    } else {
+      if (v === 'build') { // pick a piece, step to the next fit, keep one slot, then clear
+        await p.locator('#bTiles .tile').nth(2).click();
+        await p.screenshot({ path: `${shots}/phone_build.png` });
+        await p.screenshot({ path: `${shots}/phone_build_full.png`, fullPage: true });
+        const picked = await p.locator('#bOut .slot[aria-pressed="true"]').count();
+        if (picked !== 1) problems.push(`Build tab shows ${picked} kept pieces after one pick`);
+        await p.locator('#bNext').click();
+        await p.locator('#bOut .slot[data-s="bottom"]').click();
+        if (await p.locator('#bOut .slot[aria-pressed="true"]').count() !== 2) problems.push('Build tab Keep button did not hold the pants');
+        const bad = await p.evaluate(() => {
+          const out = [];
+          for (const [slot] of SLOTS) for (const k of slotPieces(slot)) {
+            const fits = buildFits({ [slot]: k });
+            if (fits.length < 5) out.push(`Build gives only ${fits.length} fits for ${k} as ${slot}`);
+            for (const f of fits) {
+              if (f[slot] !== k) out.push(`Build dropped the pick ${k}`);
+              if (![f.layer, f.top, f.bottom, f.shoes].filter(Boolean).every(owns)) out.push(`Build used a piece he does not own with ${k}`);
+              if (!STYLED[fitKey(f)] && [f.layer, f.top, f.bottom].filter(x => x && LOUD[x] === 2).length > 1) out.push(`Build put two loud pieces together with ${k}`);
+              if (/undefined|NaN/.test(fitWhy(f))) out.push(`Build wrote a broken reason for ${k}`);
+            }
+          }
+          return out;
+        });
+        problems.push(...bad);
+        await p.locator('#bClear').click();
+        if (await p.locator('#bOut .fit').count()) problems.push('Build tab did not clear');
+      } else await p.screenshot({ path: `${shots}/phone_${v}.png` });
+    }
     const sw = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     if (sw > 0) problems.push(`phone ${v} tab scrolls sideways by ${sw}px`);
   }

@@ -43,7 +43,7 @@ Updated Nov 19 from photos he sent. The keys match the `mine:true` entries in in
   - Taupe nylon jacket (FF.LA), regular length.
   - Medium gray overcoat (the key is still `myCoatBlack`; it was listed as black until Dec 26).
   - Light stone zip jacket.
-- **Shoes:** white sneakers, brown Uggs, and dark brown faux leather Chelsea boots (Chaps, bought Dec 2).
+- **Shoes:** white sneakers, black Uggs (listed as brown until Dec 26), and dark brown faux leather Chelsea boots (Chaps, bought Dec 2).
 
 ## Principles the board uses
 
@@ -245,3 +245,4 @@ Sources read: BRUTUS "My Rules for Down" (stylist Naoki Ikeda and Beams Plus buy
 
 - His overcoat is medium gray, not black. Every coat look was reworded. Gray changes the logic: it no longer matches black pieces, so build coat looks on gray with navy, burgundy, brown, cream or one bright middle layer, and use black underneath as contrast, not as a match.
 - New in his closet: Old Navy baggy workwear pants in brown and black (on top of the tan pair), and an Old Navy brown crew with cream zigzag bands. Added 7 closet looks with them. The black pants are a good dark base under the tan work jacket and the gray coat.
+- His Uggs are black, not brown. Looks built on all-brown or warm tones moved to the brown Chelseas. Use the Uggs with black, gray, navy or tan pants.
